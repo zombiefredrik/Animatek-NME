@@ -22,8 +22,23 @@
   igual sin el cambio: `test_midi_lifecycle`, `test_shortcut_table`); la aplicación compila; y con
   el banco de G1-Emu (`g1patchtest`) enlazado contra este árbol y un OS de G1-Mods con el marco:
   `frame8/both.pch` leído, enviado y sonando (−43,4 y −54,1 dBFS), y una variante añadida en vivo
-  por su índice deja el código de TZFM en el DSP, mientras que el marco solo no. Sin probar: la
-  interfaz (la aplicación no se ha abierto), morphs y mandos sobre una variante, un G1 real.
+  por su índice deja el código de TZFM en el DSP, mientras que el marco solo no. Sin probar:
+  morphs y mandos sobre una variante, un G1 real.
+
+- **A un sinte con G1-Mods se le piden también sus valores custom** (2026-12-07, zombieFredrik con
+  Claude). Las 13 peticiones GetPatch de un editor no los incluyen: eran cosa del editor. Con los
+  marcos de escape el valor custom 0 de un módulo dice qué módulo es, y al leer un patch del sinte
+  las variantes volvían como el marco vacío. El OS responde a `$4F` (con el byte de área, como los
+  nombres) con un CustomDump: `GetPatchMessage::PolyCustom` y `CommonCustom`, pedidos después de
+  las 13 solo si el sinte dice 3.09 (`totalSections` 13 o 15). Un CustomDump que llega cuando los
+  nombres ya han llegado es la respuesta a esa petición; delante de un NameDump sigue siendo la de
+  los nombres. Verificado en la aplicación contra G1-Emu con un OS de G1-Mods, por el puente MCP:
+  un patch hecho en el editor con OscA, Fold, MasterOsc, TZFM y 2Output, cableado y con mandos
+  movidos; antes del cambio, al leerlo del sinte, Fold y TZFM volvían como Frame8 con custom 0;
+  después, cerrando y abriendo NME, vuelven como Fold (109001, custom 1) y TZFM (109002, custom 2)
+  con sus parámetros y sus 5 cables. `nme_tests`: 250 de 252, como antes. La ventana no se ha
+  visto (sin permiso de captura de pantalla en esta máquina): lo que se ha comprobado es el modelo
+  que la aplicación tiene, por el puente.
 
 ## 0.29.0 — 2026-12-04
 
