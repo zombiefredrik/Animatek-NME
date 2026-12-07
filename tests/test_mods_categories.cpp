@@ -30,6 +30,7 @@ static ModuleDescriptions withLayer(bool shown)
 
 // The types the G1's OS leaves free, the only ones G1-Mods can use (its table has 128 and a patch
 // keeps a type in 7 bits; G1-Mods' tools/g1rom.py, FREE_TYPES).
+// (a frame's variant is asked by its frame's type: ModuleDescriptor::wireType)
 static bool isFreeType(int index)
 {
     static const std::set<int> free { 6, 41, 42, 55, 56, 60, 93, 101, 109, 116,
@@ -53,7 +54,7 @@ TEST_CASE("the layer adds modules of free types only, and replaces none of Clavi
         if (before.getModuleByIndex(d.index) == nullptr)
         {
             INFO(d.name << " (" << d.index << ")");
-            CHECK(isFreeType(d.index));
+            CHECK(isFreeType(d.wireType()));   // (a frame's variant: its frame's type)
             CHECK(ModuleDescriptions::isModsCategory(d.category));
         }
 }
@@ -102,7 +103,7 @@ TEST_CASE("on, a (mods) category holds only modules that are not Clavia's")
         for (const auto* d : descs.getModulesInCategory(cat))
         {
             INFO(cat << ": " << d->name << " (" << d->index << ")");
-            CHECK(ModuleDescriptions::isModsCategory(cat) == isFreeType(d->index));
+            CHECK(ModuleDescriptions::isModsCategory(cat) == isFreeType(d->wireType()));
         }
 }
 

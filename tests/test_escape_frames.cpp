@@ -1,0 +1,208 @@
+#include <doctest.h>
+#include "model/ModuleDescriptions.h"
+#include "model/Patch.h"
+#include "model/PatchParser.h"
+#include "model/PatchSerializer.h"
+#include "model/PchFileIO.h"
+#include "midi/UploadPacketizer.h"
+
+// Escape frames (G1-Mods, NOTES.md "More than 128 types"): a frame is a type number that holds
+// many modules; which one an instance is, its custom value 0 (the subtype) says. Here each of
+// them is a module of its own, a variant: its own index, panel and name, and the frame's type
+// wherever a type leaves the editor (the synth, a .pch file). The layer has the frame 109
+// (Frame8) with the variants 1 (Fold) and 2 (TZFM).
+
+static ModuleDescriptions& descriptions()
+{
+    static ModuleDescriptions descs;
+    static bool loaded = descs.loadFromFile(juce::File(NME_TEST_DATA_DIR).getChildFile("modules.xml"))
+        && descs.addFromXmlString(juce::File(NME_TEST_DATA_DIR).getChildFile("mods-modules.xml").loadFileAsString());
+    REQUIRE(loaded);
+    return descs;
+}
+
+// The module types of a raw (8-bit) ModuleDump section, in order.
+static std::vector<int> typesInModuleDump(const std::vector<uint8_t>& raw)
+{
+    size_t bit = 0;
+    auto read = [&](int n)
+    {
+        int v = 0;
+        for (int i = 0; i < n; ++i, ++bit)
+            v = (v << 1) | ((raw[bit / 8] >> (7 - bit % 8)) & 1);
+        return v;
+    };
+    REQUIRE(read(8) == 74);
+    read(1);
+    const int count = read(7);
+    std::vector<int> types;
+    for (int i = 0; i < count; ++i)
+    {
+        types.push_back(read(7));
+        read(21);   // index, x, y
+    }
+    return types;
+}
+
+static std::unique_ptr<Patch> buildPatch()
+{
+    auto& descs = descriptions();
+    const auto* fold = descs.getVariant(109, 1);
+    const auto* tzfm = descs.getVariant(109, 2);
+    const auto* oscA = descs.getModuleByName("OscA");
+    const auto* out2 = descs.getModuleByName("2Output");
+    REQUIRE(fold != nullptr);
+    REQUIRE(tzfm != nullptr);
+    auto patch = std::make_unique<Patch>();
+    patch->setName("FRAMES");
+    auto* mOsc  = patch->createModule(1, oscA->index, 0, 1,  "Osc",  descs);
+    auto* mFold = patch->createModule(1, fold->index, 0, 8,  "Fold", descs);
+    auto* mTzfm = patch->createModule(1, tzfm->index, 0, 14, "TZFM", descs);
+    auto* mOut  = patch->createModule(1, out2->index, 0, 20, "Out",  descs);
+    REQUIRE(mFold != nullptr);
+    REQUIRE(mTzfm != nullptr);
+    mFold->getParameter(0)->setValue(80);
+    mFold->getParameter(3)->setValue(110);
+    mTzfm->getParameter(2)->setValue(24);
+    patch->getPolyVoiceArea().addConnection(mOsc->getConnector(0, true), mFold->getConnector(1, false));
+    patch->getPolyVoiceArea().addConnection(mFold->getConnector(0, true), mOut->getConnector(0, false));
+    patch->getPolyVoiceArea().addConnection(mOsc->getConnector(0, true), mTzfm->getConnector(2, false));
+    patch->getPolyVoiceArea().addConnection(mTzfm->getConnector(0, true), mOut->getConnector(1, false));
+    return patch;
+}
+
+static Module* named(Patch& patch, const char* title)
+{
+    for (const auto& m : patch.getPolyVoiceArea().getModules())
+        if (m->getTitle() == title)
+            return m.get();
+    return nullptr;
+}
+
+TEST_CASE("the layer's frame and its variants")
+{
+    auto& descs = descriptions();
+    const auto* frame = descs.getModuleByIndex(109);
+    REQUIRE(frame != nullptr);
+    CHECK_FALSE(frame->instantiable);          // what its variants are written as, not a module to place
+    CHECK(frame->wireType() == 109);
+
+    const auto* fold = descs.getVariant(109, 1);
+    const auto* tzfm = descs.getVariant(109, 2);
+    REQUIRE(fold != nullptr);
+    REQUIRE(tzfm != nullptr);
+    CHECK(fold->name == "Fold");
+    CHECK(tzfm->name == "TZFM");
+    CHECK(fold->instantiable);
+    CHECK(fold->index > 127);                  // an index of its own, which no patch carries
+    CHECK(fold->index != tzfm->index);
+    CHECK(fold->wireType() == 109);
+    CHECK(tzfm->wireType() == 109);
+    CHECK(descs.getVariant(109, 0) == nullptr);
+    CHECK(descs.getVariant(109, 9) == nullptr);
+
+    // A variant's dumps are the frame's as they stand: the same count of parameters, all the
+    // frame's width, and one custom parameter whose default is the subtype.
+    auto count = [](const ModuleDescriptor& d, const char* cls)
+    {
+        int n = 0;
+        for (const auto& p : d.parameters) if (p.paramClass == cls) ++n;
+        return n;
+    };
+    for (const auto* v : { fold, tzfm })
+    {
+        CHECK(count(*v, "parameter") == count(*frame, "parameter"));
+        CHECK(count(*v, "custom") == 1);
+        for (const auto& p : v->parameters)
+        {
+            if (p.paramClass == "parameter") CHECK(p.maxValue == 127);
+            if (p.paramClass == "custom") CHECK(p.defaultValue == v->subtype);
+        }
+    }
+}
+
+TEST_CASE("a variant goes to the synth as its frame, and comes back as itself")
+{
+    auto& descs = descriptions();
+    auto patch = buildPatch();
+    PatchSerializer serializer;
+    const auto raw = serializer.serializeForUpload(*patch);
+
+    bool sawModules = false;
+    for (const auto& s : raw)
+        if (!s.empty() && s[0] == 74 && (s[1] & 0x80))      // the poly ModuleDump
+        {
+            sawModules = true;
+            const auto types = typesInModuleDump(s);
+            REQUIRE(types.size() == 4);
+            for (const int t : types) CHECK(t < 128);
+            CHECK(std::count(types.begin(), types.end(), 109) == 2);
+        }
+    CHECK(sawModules);
+
+    std::vector<std::vector<uint8_t>> midi;
+    for (const auto& s : raw)
+        midi.push_back(UploadPacketizer::pack7Bit(s.data(), s.size()));
+    PatchParser parser(descs);
+    const auto back = parser.parse(midi);
+    REQUIRE(back != nullptr);
+
+    auto* fold = named(*back, "Fold");
+    auto* tzfm = named(*back, "TZFM");
+    REQUIRE(fold != nullptr);
+    REQUIRE(tzfm != nullptr);
+    CHECK(fold->getDescriptor() == descs.getVariant(109, 1));
+    CHECK(tzfm->getDescriptor() == descs.getVariant(109, 2));
+    CHECK(fold->getParameter(0)->getValue() == 80);
+    CHECK(fold->getParameter(3)->getValue() == 110);
+    CHECK(tzfm->getParameter(2)->getValue() == 24);
+    CHECK(back->getPolyVoiceArea().getConnections().size() == 4);
+
+    // and what it would send again is what it got
+    const auto again = serializer.serializeForUpload(*back);
+    REQUIRE(again.size() == raw.size());
+    for (size_t i = 0; i < raw.size(); ++i)
+        if (!raw[i].empty() && (raw[i][0] == 74 || raw[i][0] == 77 || raw[i][0] == 91 || raw[i][0] == 82))
+            CHECK(again[i] == raw[i]);
+}
+
+TEST_CASE("a variant in a .pch file is the frame's type and the subtype in its custom value")
+{
+    auto& descs = descriptions();
+    auto patch = buildPatch();
+    const auto file = juce::File::createTempFile(".pch");
+    PchFileIO io(descs);
+    REQUIRE(io.writeFile(*patch, file));
+    const auto text = file.loadFileAsString().replace("\r\n", "\n");
+    CHECK(text.contains("\n2 109 0 8 \n"));         // module 2: type 109 in the ModuleDump
+    CHECK(text.contains("\n3 109 0 14 \n"));
+    CHECK(text.contains("\n2 109 8 80 "));          // the frame's eight parameters
+    CHECK(text.contains("\n2 1 1 \n"));             // its one custom value: subtype 1
+    CHECK(text.contains("\n3 1 2 \n"));
+    CHECK_FALSE(text.contains("109001"));
+
+    const auto back = io.readFile(file);
+    REQUIRE(back != nullptr);
+    auto* fold = named(*back, "Fold");
+    auto* tzfm = named(*back, "TZFM");
+    REQUIRE(fold != nullptr);
+    REQUIRE(tzfm != nullptr);
+    CHECK(fold->getDescriptor() == descs.getVariant(109, 1));
+    CHECK(tzfm->getDescriptor() == descs.getVariant(109, 2));
+    CHECK(fold->getParameter(0)->getValue() == 80);
+    CHECK(back->getPolyVoiceArea().getConnections().size() == 4);
+
+    // A subtype this editor does not know (or none) leaves the frame, and the file's value.
+    for (const char* sub : { "0", "9" })
+    {
+        const auto other = juce::File::createTempFile(".pch");
+        other.replaceWithText(text.replace("\n2 1 1 \n", juce::String("\n2 1 ") + sub + " \n"));
+        const auto p = io.readFile(other);
+        REQUIRE(p != nullptr);
+        const auto* m = p->getPolyVoiceArea().getModuleByIndex(2);
+        REQUIRE(m != nullptr);
+        CHECK(m->getDescriptor() == descs.getModuleByIndex(109));
+        other.deleteFile();
+    }
+    file.deleteFile();
+}

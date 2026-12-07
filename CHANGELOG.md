@@ -2,6 +2,28 @@
 
 ## Unreleased
 
+- **Marcos de escape de G1-Mods: más módulos que los 128 números de tipo** (2026-12-07, zombieFredrik
+  con Claude). Un marco es un número de tipo que contiene muchos módulos; cuál es cada instancia lo
+  dice su valor custom 0, el subtipo (G1-Mods, NOTES.md, «More than 128 types»). Aquí cada uno es un
+  módulo propio, una variante: con su índice (marco × 1000 + subtipo, que ningún patch lleva), su
+  panel y su nombre, y el tipo del marco allí donde un tipo sale del editor. `ModuleDescriptor`:
+  `frame`, `subtype` y `wireType()`; `ModuleDescriptions::getVariant`; `role="frame"` deja el marco
+  fuera de la barra de módulos. Hacia el sinte y al `.pch` va el tipo del marco (`PatchSerializer`,
+  `PchFileIO`, `PatchSynchronizer`: el NewModule ya llevaba los valores custom, así que el subtipo
+  viaja en el mismo paquete). Al leer, del sinte o de un fichero, se lee una vez para conocer los
+  subtipos y otra con las variantes en su sitio (`ModuleVariants.h`): el volcado de módulos llega
+  antes que los valores custom. La descripción de una variante trae los parámetros del marco (los
+  suyos primero, el resto sin usar) y un parámetro custom, el subtipo, de modo que sus volcados son
+  los del marco tal cual. `data/mods-modules.xml` y `mods-theme.xml`: el marco 109 (Frame8) con las
+  variantes Fold y TZFM, escritos por `make_nme_data.py` de G1-Mods. Verificado: `nme_tests`
+  (`test_escape_frames.cpp`: el marco y sus variantes; una variante va al sinte como su marco y
+  vuelve como ella misma, con parámetros y cables; en un `.pch` es el tipo del marco y el subtipo;
+  un subtipo desconocido deja el marco), 250 de 252 casos (los dos que fallan en macOS fallan
+  igual sin el cambio: `test_midi_lifecycle`, `test_shortcut_table`); la aplicación compila; y con
+  el banco de G1-Emu (`g1patchtest`) enlazado contra este árbol y un OS de G1-Mods con el marco:
+  `frame8/both.pch` leído, enviado y sonando (−43,4 y −54,1 dBFS), y una variante añadida en vivo
+  por su índice deja el código de TZFM en el DSP, mientras que el marco solo no. Sin probar: la
+  interfaz (la aplicación no se ha abierto), morphs y mandos sobre una variante, un G1 real.
 - **Nada de la cola sale entre los paquetes de una subida** (2026-12-07, Claude). G1-Emu #81 (código 6, «Unfinished bubble»): la traza de GitHubberGeko mostró un
   SlotActivated de NME entre el paquete 1 y el 2. Los paquetes van en crudo, fuera de la cola, y el
   ACK del paquete 1 liberaba la cola, que soltaba el SlotActivated (o el SlotsSelected) de una

@@ -58,6 +58,11 @@ void ModuleDescriptions::parseModule(const juce::XmlElement& elem)
     if (desc.category == "Seqencer") desc.category = "Sequencer";  // typo in modules.xml
     if (desc.category == "Morph" || elem.getStringAttribute("role") == "morph")
         desc.instantiable = false;
+    // An escape frame is what its variants are written as, not a module to place.
+    if (elem.getStringAttribute("role") == "frame")
+        desc.instantiable = false;
+    desc.frame   = elem.getIntAttribute("frame", -1);
+    desc.subtype = elem.getIntAttribute("subtype", 0);
 
     // Parse child elements
     for (auto* child = elem.getFirstChildElement(); child != nullptr; child = child->getNextElement())
@@ -128,7 +133,15 @@ void ModuleDescriptions::parseModule(const juce::XmlElement& elem)
     auto idx = modules.size();
     modules.push_back(std::move(desc));
     indexLookup[modules[idx].index] = idx;
+    if (modules[idx].frame >= 0)
+        variantLookup[{ modules[idx].frame, modules[idx].subtype }] = idx;
     nameLookup[modules[idx].name] = idx;
+}
+
+const ModuleDescriptor* ModuleDescriptions::getVariant(int frame, int subtype) const
+{
+    auto it = variantLookup.find({ frame, subtype });
+    return it != variantLookup.end() ? &modules[it->second] : nullptr;
 }
 
 const ModuleDescriptor* ModuleDescriptions::getModuleByIndex(int index) const

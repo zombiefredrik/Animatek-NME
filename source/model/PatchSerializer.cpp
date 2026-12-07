@@ -218,7 +218,7 @@ std::vector<uint8_t> PatchSerializer::serializeModuleDump(const Patch& patch, in
 
     for (const auto& m : modules)
     {
-        bs.writeBits(m->getDescriptor()->index, 7);  // module type
+        bs.writeBits(m->getDescriptor()->wireType(), 7);  // module type (a variant's: its frame)
         bs.writeBits(m->getContainerIndex(), 7);     // index
         bs.writeBits(m->getPosition().x, 7);         // xpos
         bs.writeBits(m->getPosition().y, 7);         // ypos
@@ -298,7 +298,7 @@ std::vector<uint8_t> PatchSerializer::serializeParameterDump(const Patch& patch,
             continue;
 
         bs.writeBits(m->getContainerIndex(), 7);      // index
-        bs.writeBits(m->getDescriptor()->index, 7);   // module type
+        bs.writeBits(m->getDescriptor()->wireType(), 7);   // module type
 
         for (const auto& pd : m->getDescriptor()->parameters)
         {
