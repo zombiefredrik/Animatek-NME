@@ -2,6 +2,14 @@
 
 ## Unreleased
 
+- **Capa de G1-Mods: ocho variantes más del marco Frame8** (2026-12-07, zombieFredrik con Claude).
+  `data/mods-modules.xml` y `data/mods-theme.xml` escritos de nuevo por `tools/make_nme_data.py --layer`
+  de G1-Mods (rama `more-modules`): CSaw, Swarm, Byte, Acid, CZ, Triple, Chip y Rings, subtipos 16-23
+  del marco 109. Sus selectores llevan su propio máximo (CZ: onda A 0-6, onda B 0-7, ventana 0-5;
+  Byte: fórmula 0-15, rate 0-7, B 0-15): en un patch cada parámetro del marco sigue ocupando 7 bits.
+  Solo datos, sin cambios de código. Comprobado en G1-Mods: `tests/check_nme_data.py` (los máximos del
+  OS frente a los de esta capa para cada variante) y el test de cada módulo en G1-Emu.
+
 - **Marcos de escape de G1-Mods: más módulos que los 128 números de tipo** (2026-12-07, zombieFredrik
   con Claude). Un marco es un número de tipo que contiene muchos módulos; cuál es cada instancia lo
   dice su valor custom 0, el subtipo (G1-Mods, NOTES.md, «More than 128 types»). Aquí cada uno es un
