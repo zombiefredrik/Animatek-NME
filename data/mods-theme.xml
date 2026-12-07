@@ -630,6 +630,10 @@
 		<name>Frame8</name>
 		<label x="60" y="24">escape frame: its subtype says which module</label>
 	</module>
+	<module component-id="m116" width="255" height="62">
+		<name>Frame16</name>
+		<label x="60" y="24">escape frame: its subtype says which module</label>
+	</module>
 	<module component-id="m109001" width="255" height="62">
 		<name>Fold</name>
 		<connector x="2" y="46" size="13" class="cAUDIO">
