@@ -1066,7 +1066,7 @@
 		<label x="130" y="48">chip tune</label>
 	</module>
 	<module component-id="m109023" width="255" height="62">
-		<name>Rings</name>
+		<name>Circles</name>
 		<connector x="2" y="46" size="13" class="cAUDIO">
 			<connector component-id="c5" alt="in" />
 		</connector>

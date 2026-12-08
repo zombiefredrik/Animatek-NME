@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+- **Capa de G1-Mods: Rings se llama Circles** (2026-12-08, zombieFredrik con Claude). El subtipo 23 del
+  marco 109 cambia de nombre en `data/mods-modules.xml` y `data/mods-theme.xml` (escritos de nuevo por
+  `tools/make_nme_data.py --layer` de G1-Mods, rama `more-modules`): Mutable Instruments pide que el
+  trabajo de otros no conserve el nombre de sus módulos. Un patch guarda el tipo del marco y el subtipo,
+  no el nombre: nada cambia en los patches. Solo datos.
 - **Capa de G1-Mods: ocho variantes más del marco Frame8** (2026-12-07, zombieFredrik con Claude).
   `data/mods-modules.xml` y `data/mods-theme.xml` escritos de nuevo por `tools/make_nme_data.py --layer`
   de G1-Mods (rama `more-modules`): CSaw, Swarm, Byte, Acid, CZ, Triple, Chip y Rings, subtipos 16-23
