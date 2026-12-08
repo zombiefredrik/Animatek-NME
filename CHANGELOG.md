@@ -2,6 +2,15 @@
 
 ## Unreleased
 
+- **Capa de G1-Mods: cinco baterías, y la carga de cada módulo sacada de sus ciclos** (2026-12-08,
+  zombieFredrik con Claude). `data/mods-modules.xml` y `data/mods-theme.xml` escritos de nuevo por
+  `tools/make_nme_data.py --layer` de G1-Mods, rama `drums`: los subtipos 24 a 28 del marco 109 son
+  Kick8, Snare8, Hat8 (del TR-808) y Kick9, Snare9 (del TR-909), todos escritos a partir de los modelos
+  de Plaits (MIT). El atributo `cycles` de cada módulo de G1-Mods ya no es una cifra puesta a mano: es
+  lo que el módulo declara al OS (su muestra más cara, con cada instrucción a su coste medido en
+  G1-Emu) dividido entre 7,82 ciclos por punto, así que el medidor de carga de NME avisa cuando un
+  patch no cabe en un DSP (antes el bombo decía 4,5 % y costaba 63 %). Solo datos; comprobado con
+  `tests/check_nme_data.py` de G1-Mods y tocando los cinco desde NME en G1-Emu.
 - **Marcos de escape: los parámetros de una variante viajan con el ancho de su marco** (2026-12-08,
   zombieFredrik con Claude). Una variante puede dar a un parámetro un máximo propio (un selector 0-7:
   el Mode de Chip, las ondas de CZ, la forma de Triple, la fórmula de Byte), pero en un volcado sus
