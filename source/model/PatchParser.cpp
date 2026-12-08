@@ -28,6 +28,10 @@ static int parameterBitWidth(const ModuleDescriptor& desc, const ParameterDescri
     if (desc.index == 97 && pd.index == 2 && pd.paramClass == "parameter")
         return 7;
 
+    // Escape frames: a variant's parameters are its frame's in a dump, 7 bits each.
+    if (desc.frame >= 0 && pd.paramClass == "parameter")
+        return 7;
+
     return pdlBitWidth(pd.maxValue);
 }
 

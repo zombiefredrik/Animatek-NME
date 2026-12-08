@@ -31,6 +31,14 @@ static int parameterBitWidth(const Module& module, const ParameterDescriptor& pd
         && pd.paramClass == "parameter")
         return 7;
 
+    // Escape frames: a variant's parameters travel as its frame's, which are 7 bits each
+    // whatever the variant's own maximum is (a selector 0-7 is still 7 bits in a dump).
+    // The variant's width here would misalign the dump, and the synth rejects the patch.
+    if (module.getDescriptor() != nullptr
+        && module.getDescriptor()->frame >= 0
+        && pd.paramClass == "parameter")
+        return 7;
+
     return pdlBitWidth(pd.maxValue);
 }
 
