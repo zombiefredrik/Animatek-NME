@@ -135,7 +135,7 @@ MainComponent::MainComponent(juce::ApplicationProperties &props)
       std::vector<std::pair<int, int>> byIndex;   // (index, width) of each real parameter
       for (const auto& pd : d.parameters)
         if (pd.paramClass == "parameter")
-          byIndex.push_back({pd.index, PatchSerializer::bitWidth(pd.maxValue)});
+          byIndex.push_back({pd.index, d.frame >= 0 ? 7 : PatchSerializer::bitWidth(pd.maxValue)});   // a variant's are its frame's
       std::sort(byIndex.begin(), byIndex.end());
       std::vector<int> widths;
       for (const auto& [index, width] : byIndex) widths.push_back(width);

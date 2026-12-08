@@ -2,6 +2,19 @@
 
 ## Unreleased
 
+- **Marcos de escape: los parámetros de una variante viajan con el ancho de su marco** (2026-12-08,
+  zombieFredrik con Claude). Una variante puede dar a un parámetro un máximo propio (un selector 0-7:
+  el Mode de Chip, las ondas de CZ, la forma de Triple, la fórmula de Byte), pero en un volcado sus
+  parámetros son los del marco, de 7 bits cada uno. `PatchSerializer` y `PatchParser` tomaban el ancho
+  del máximo de la variante (3 bits para 0-7): el volcado quedaba desalineado y el sinte rechazaba el
+  patch con «stream execute error» (Chip, CZ, Triple, Swarm), o lo aceptaba con los valores cambiados
+  (Byte). Ahora una variante usa 7 bits, también en los anchos que `MainComponent` da a
+  `ParameterEncoder`. No se había visto porque el banco de pruebas de G1-Mods estaba compilado contra
+  un árbol de NME sin variantes, que enviaba el marco tal cual. Comprobado: caso nuevo en
+  `tests/test_escape_frames.cpp` (el volcado de Chip es el de otra variante del mismo marco con los
+  mismos valores, y vuelve con su Mode); `g1patchtest` compilado contra este árbol, donde cinco
+  pruebas de módulos de G1-Mods fallaban y ahora pasan; y con NME y G1-Emu, `chip.pch` subido desde
+  el editor.
 - **Marcos de escape de G1-Mods: más módulos que los 128 números de tipo** (2026-12-07, zombieFredrik
   con Claude). Un marco es un número de tipo que contiene muchos módulos; cuál es cada instancia lo
   dice su valor custom 0, el subtipo (G1-Mods, NOTES.md, «More than 128 types»). Aquí cada uno es un

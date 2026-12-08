@@ -206,3 +206,58 @@ TEST_CASE("a variant in a .pch file is the frame's type and the subtype in its c
     }
     file.deleteFile();
 }
+
+// A variant may give a parameter a maximum of its own (a selector 0-7): that is for the panel.
+// In a dump its parameters are the frame's, 7 bits each; a narrower field would misalign the
+// dump and the synth answers "stream execute error". The layer's Chip (109 / 22) has Mode 0-7.
+TEST_CASE("a variant's parameters travel at its frame's width, whatever their own maximum")
+{
+    auto& descs = descriptions();
+    const auto* chip = descs.getVariant(109, 22);
+    const auto* fold = descs.getVariant(109, 1);
+    REQUIRE(chip != nullptr);
+    REQUIRE(fold != nullptr);
+    bool narrow = false;
+    for (const auto& pd : chip->parameters)
+        if (pd.paramClass == "parameter" && pd.maxValue < 127)
+            narrow = true;
+    REQUIRE(narrow);                                // else this tests nothing
+
+    auto dumpOf = [&](const ModuleDescriptor* variant)
+    {
+        Patch patch;
+        patch.setName("WIDTH");
+        auto* m = patch.createModule(1, variant->index, 0, 1, "V", descs);
+        REQUIRE(m != nullptr);
+        const int values[8] = { 64, 64, 5, 100, 90, 0, 0, 0 };     // all eight: their defaults differ
+        for (int i = 0; i < 8; ++i)
+            m->getParameter(i)->setValue(values[i]);
+        PatchSerializer serializer;
+        std::vector<uint8_t> parameters;
+        for (const auto& s : serializer.serializeForUpload(patch))
+            if (!s.empty() && s[0] == 77 && (s[1] & 0x80))      // the poly ParameterDump
+                parameters = s;
+        return parameters;
+    };
+    const auto asChip = dumpOf(chip), asFold = dumpOf(fold);
+    REQUIRE(!asChip.empty());
+    CHECK(asChip == asFold);                        // the same frame, the same values: the same dump
+
+    Patch patch;
+    patch.setName("WIDTH");
+    auto* m = patch.createModule(1, chip->index, 0, 1, "Chip", descs);
+    m->getParameter(2)->setValue(5);
+    m->getParameter(4)->setValue(99);
+    PatchSerializer serializer;
+    std::vector<std::vector<uint8_t>> midi;
+    for (const auto& s : serializer.serializeForUpload(patch))
+        midi.push_back(UploadPacketizer::pack7Bit(s.data(), s.size()));
+    PatchParser parser(descs);
+    const auto back = parser.parse(midi);
+    REQUIRE(back != nullptr);
+    auto* again = named(*back, "Chip");
+    REQUIRE(again != nullptr);
+    CHECK(again->getDescriptor() == chip);
+    CHECK(again->getParameter(2)->getValue() == 5);
+    CHECK(again->getParameter(4)->getValue() == 99);
+}
