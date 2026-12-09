@@ -2,6 +2,20 @@
 
 ## Unreleased
 
+- **Una subida completa lleva los valores custom de cada módulo, no los del que tuvo su índice**
+  (2026-12-09, zombieFredrik con Claude). `PatchSerializer::serializeCustomDump` tomaba, para cada
+  módulo, la entrada con la que se leyó el patch (`polyCustomDump`/`commonCustomDump`) si había una
+  con su índice, y solo si no, los valores por defecto. Esas entradas van por índice de módulo y un
+  índice se reutiliza: se borra un módulo, se añade otro y el nuevo ocupa el hueco. La siguiente
+  subida completa (la que sigue a un borrado, por ejemplo) enviaba el módulo nuevo con los valores
+  del antiguo, y un valor custom cambiado en el editor salía como se había cargado. En un módulo de
+  fábrica es la unidad de frecuencia de OscA; en un marco de escape es qué módulo es: un Monk
+  (109 / 32) borrado y un Organ (116 / 2) añadido en su índice, y la subida mandó el Organ como
+  subtipo 32 de su marco, que no existe, así que el patch quedó mudo. Ahora salen los parámetros
+  custom del propio módulo, como en el `.pch` y en el NewModule (al leer un patch esas entradas ya
+  se aplican a los parámetros). Comprobado: caso nuevo en `tests/test_escape_frames.cpp`, que falla
+  con el código anterior; la sesión grabada (el `pcport-in.bin` de G1-Emu) reproducida en
+  `g1patchtest` deja el patch mudo con el subtipo 32 y suena con el 2.
 - **Marcos de escape de G1-Mods: más módulos que los 128 números de tipo** (2026-12-07, zombieFredrik
   con Claude). Un marco es un número de tipo que contiene muchos módulos; cuál es cada instancia lo
   dice su valor custom 0, el subtipo (G1-Mods, NOTES.md, «More than 128 types»). Aquí cada uno es un

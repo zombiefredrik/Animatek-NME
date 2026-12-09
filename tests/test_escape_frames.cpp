@@ -206,3 +206,67 @@ TEST_CASE("a variant in a .pch file is the frame's type and the subtype in its c
     }
     file.deleteFile();
 }
+
+// The custom values of an upload are the modules' own, not the ones the patch was read with.
+// Those are kept by module index, and an index is used again: delete a module, add another, and
+// the new one sits where the old one was. Seen 2026-12-09: a Monk (109 / 32) deleted, an Organ
+// (116 / 2) added in its place, and the next full upload sent the Organ as subtype 32 of its
+// frame, which is no module: the patch went silent.
+TEST_CASE("an upload carries each module's own custom values, not those of a module that had its index")
+{
+    auto& descs = descriptions();
+    auto first = buildPatch();
+    PatchSerializer serializer;
+    std::vector<std::vector<uint8_t>> midi;
+    for (const auto& s : serializer.serializeForUpload(*first))
+        midi.push_back(UploadPacketizer::pack7Bit(s.data(), s.size()));
+    PatchParser parser(descs);
+    const auto patch = parser.parse(midi);          // read from a synth: the custom entries are kept
+    REQUIRE(patch != nullptr);
+
+    auto customOf = [&](const int index)
+    {
+        for (const auto& raw : serializer.serializeForUpload(*patch))
+        {
+            if (raw.empty() || raw[0] != 91 || !(raw[1] & 0x80))    // the poly CustomDump
+                continue;
+            size_t bit = 9;
+            auto read = [&](int n)
+            {
+                int v = 0;
+                for (int i = 0; i < n; ++i, ++bit)
+                    v = (v << 1) | ((raw[bit / 8] >> (7 - bit % 8)) & 1);
+                return v;
+            };
+            const int modules = read(7);
+            for (int m = 0; m < modules; ++m)
+            {
+                const int idx = read(7), count = read(8);
+                std::vector<int> values;
+                for (int k = 0; k < count; ++k) values.push_back(read(8));
+                if (idx == index) return values;
+            }
+        }
+        return std::vector<int>{};
+    };
+
+    auto* fold = named(*patch, "Fold");
+    REQUIRE(fold != nullptr);
+    const int index = fold->getContainerIndex();
+    CHECK(customOf(index) == std::vector<int>{ 1 });
+
+    // Fold out, TZFM in: the lowest free index is the one Fold had.
+    patch->getPolyVoiceArea().removeModule(fold);
+    auto* added = patch->createModule(1, descs.getVariant(109, 2)->index, 0, 8, "Second", descs);
+    REQUIRE(added != nullptr);
+    REQUIRE(added->getContainerIndex() == index);
+    CHECK(customOf(index) == std::vector<int>{ 2 });
+
+    // And a custom value changed in the editor goes out as it stands (OscA's frequency unit).
+    auto* osc = named(*patch, "Osc");
+    REQUIRE(osc != nullptr);
+    for (auto& p : osc->getParameters())
+        if (p.getDescriptor()->paramClass == "custom")
+            p.setValue(1);
+    CHECK(customOf(osc->getContainerIndex()) == std::vector<int>{ 1 });
+}
