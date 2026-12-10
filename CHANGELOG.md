@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+- **La capa: los nombres largos de los módulos de zombieFredrik terminan en «(G1M-zF)»**
+  (2026-12-10, zombieFredrik con Claude). Escrita otra vez con `make_nme_data.py --layer` desde la
+  rama `room` de G1-Mods: 31 líneas de `data/mods-modules.xml`, solo nombres largos. Local.
+
 - **El formateador «value+N» / «value-N» vale para cualquier N** (2026-12-10, zombieFredrik con
   Claude). `ValueFormatters::format` solo reconocía dos textos, «value+1» y «value-64»; cualquier
   otro caía al valor en crudo. Los módulos de la capa dicen «value+2» (Steps de ChipArp: 0..2 son
