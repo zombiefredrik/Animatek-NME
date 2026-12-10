@@ -18,7 +18,7 @@
     <parameter component-id="p1" index="0" name="type" class="parameter" maxValue="1" extension="m1" />
     <parameter component-id="m1" index="0" name="morph:type" class="morph" role="morph"  minValue="-1" maxValue="1" />
     <!-- custom attributes -->
-    <attribute name="cycles" type="double" value="1.9" />
+    <attribute name="cycles" type="double" value="2.2" />
     <attribute name="x-mem" type="double" value="0.25" />
     <attribute name="y-mem" type="double" value="0.0" />
     <attribute name="prog-mem" type="double" value="1.75" />
@@ -61,7 +61,7 @@
     <parameter component-id="m12" index="11" name="morph:level" class="morph" role="morph"  minValue="-100" maxValue="100" />
     <light component-id="ledStep1-8" type="led-array" name="Step 1-8" minValue="0" maxValue="8" />
     <!-- custom attributes -->
-    <attribute name="cycles" type="double" value="2.5" />
+    <attribute name="cycles" type="double" value="2.8" />
     <attribute name="x-mem" type="double" value="0.5" />
     <attribute name="y-mem" type="double" value="0.0" />
     <attribute name="prog-mem" type="double" value="1.2" />
@@ -95,7 +95,7 @@
     <parameter component-id="m4" index="3" name="morph:scale" class="morph" role="morph"  minValue="-127" maxValue="127" />
     <light component-id="ledBits" type="led-array" name="Bits 1-8" minValue="0" maxValue="255" />
     <!-- custom attributes -->
-    <attribute name="cycles" type="double" value="3.4" />
+    <attribute name="cycles" type="double" value="3.9" />
     <attribute name="x-mem" type="double" value="0.35" />
     <attribute name="y-mem" type="double" value="0.0" />
     <attribute name="prog-mem" type="double" value="2.0" />
@@ -118,7 +118,7 @@
     <parameter component-id="m2" index="1" name="morph:scale" class="morph" role="morph"  minValue="-15" maxValue="15" />
     <parameter component-id="m3" index="2" name="morph:octave" class="morph" role="morph"  minValue="-8" maxValue="8" />
     <!-- custom attributes -->
-    <attribute name="cycles" type="double" value="1.3" />
+    <attribute name="cycles" type="double" value="1.5" />
     <attribute name="x-mem" type="double" value="0.5" />
     <attribute name="y-mem" type="double" value="0.0" />
     <attribute name="prog-mem" type="double" value="0.75" />
@@ -143,7 +143,7 @@
     <connector component-id="c10" index="7" name="out 8" type="output" signal="logic" />
     <light component-id="ledStep1-8" type="led-array" name="Step 1-8" minValue="0" maxValue="8" />
     <!-- custom attributes -->
-    <attribute name="cycles" type="double" value="2.6" />
+    <attribute name="cycles" type="double" value="2.9" />
     <attribute name="x-mem" type="double" value="0.2" />
     <attribute name="y-mem" type="double" value="0.0" />
     <attribute name="prog-mem" type="double" value="1.5" />
@@ -171,7 +171,7 @@
     <parameter component-id="m1" index="0" name="morph:sel" class="morph" role="morph"  minValue="-7" maxValue="7" />
     <light component-id="ledSel1-8" type="led-array" name="Sel 1-8" minValue="0" maxValue="8" />
     <!-- custom attributes -->
-    <attribute name="cycles" type="double" value="1.3" />
+    <attribute name="cycles" type="double" value="1.5" />
     <attribute name="x-mem" type="double" value="0.1" />
     <attribute name="y-mem" type="double" value="0.0" />
     <attribute name="prog-mem" type="double" value="1.0" />
@@ -204,7 +204,7 @@
     <parameter component-id="m6" index="5" name="morph:length" class="morph" role="morph"  minValue="-16" maxValue="16" />
     <parameter component-id="m7" index="6" name="morph:unipolar" class="morph" role="morph"  minValue="-1" maxValue="1" />
     <!-- custom attributes -->
-    <attribute name="cycles" type="double" value="5.4" />
+    <attribute name="cycles" type="double" value="6.2" />
     <attribute name="x-mem" type="double" value="0.5" />
     <attribute name="y-mem" type="double" value="0.0" />
     <attribute name="prog-mem" type="double" value="2.5" />
@@ -242,7 +242,7 @@
     <parameter component-id="m1" index="0" name="morph:mode" class="morph" role="morph"  minValue="-2" maxValue="2" />
     <light component-id="ledBits" type="led-array" name="Bits 1-8" minValue="0" maxValue="255" />
     <!-- custom attributes -->
-    <attribute name="cycles" type="double" value="4.4" />
+    <attribute name="cycles" type="double" value="5.1" />
     <attribute name="x-mem" type="double" value="0.3" />
     <attribute name="y-mem" type="double" value="0.0" />
     <attribute name="prog-mem" type="double" value="2.0" />
@@ -269,7 +269,7 @@
     <parameter component-id="m3" index="2" name="morph:lo" class="morph" role="morph"  minValue="-127" maxValue="127" />
     <parameter component-id="m4" index="3" name="morph:hi" class="morph" role="morph"  minValue="-127" maxValue="127" />
     <!-- custom attributes -->
-    <attribute name="cycles" type="double" value="1.5" />
+    <attribute name="cycles" type="double" value="1.7" />
     <attribute name="x-mem" type="double" value="0.3" />
     <attribute name="y-mem" type="double" value="0.0" />
     <attribute name="prog-mem" type="double" value="1.0" />
@@ -301,7 +301,7 @@
     <parameter component-id="m6" index="5" name="morph:sustain" class="morph" role="morph"  minValue="-127" maxValue="127" />
     <parameter component-id="m7" index="6" name="morph:release" class="morph" role="morph"  minValue="-127" maxValue="127" />
     <!-- custom attributes -->
-    <attribute name="cycles" type="double" value="3.3" />
+    <attribute name="cycles" type="double" value="3.8" />
     <attribute name="x-mem" type="double" value="0.6" />
     <attribute name="y-mem" type="double" value="0.0" />
     <attribute name="prog-mem" type="double" value="1.75" />
@@ -326,7 +326,7 @@
     <parameter component-id="m2" index="1" name="morph:decay" class="morph" role="morph"  minValue="-127" maxValue="127" />
     <parameter component-id="m3" index="2" name="morph:damp" class="morph" role="morph"  minValue="-127" maxValue="127" />
     <!-- custom attributes -->
-    <attribute name="cycles" type="double" value="29.5" />
+    <attribute name="cycles" type="double" value="34.0" />
     <attribute name="x-mem" type="double" value="73.0" />
     <attribute name="y-mem" type="double" value="0.0" />
     <attribute name="prog-mem" type="double" value="4.5" />
@@ -350,7 +350,7 @@
     <parameter component-id="m2" index="1" name="morph:vel" class="morph" role="morph"  minValue="-127" maxValue="127" />
     <parameter component-id="m3" index="2" name="morph:mute" class="morph" role="morph"  minValue="-127" maxValue="127" />
     <!-- custom attributes -->
-    <attribute name="cycles" type="double" value="2.0" />
+    <attribute name="cycles" type="double" value="2.3" />
     <attribute name="x-mem" type="double" value="0.35" />
     <attribute name="y-mem" type="double" value="0.0" />
     <attribute name="prog-mem" type="double" value="1.5" />
@@ -398,7 +398,7 @@
     <parameter component-id="m3" index="2" name="morph:chan" class="morph" role="morph"  minValue="-15" maxValue="15" />
     <parameter component-id="m4" index="3" name="morph:level" class="morph" role="morph"  minValue="-100" maxValue="100" />
     <!-- custom attributes -->
-    <attribute name="cycles" type="double" value="1.7" />
+    <attribute name="cycles" type="double" value="2.0" />
     <attribute name="x-mem" type="double" value="0.45" />
     <attribute name="y-mem" type="double" value="0.0" />
     <attribute name="prog-mem" type="double" value="1.5" />
@@ -455,7 +455,7 @@
     <parameter component-id="m7" index="6" name="morph:p7" class="morph" role="morph"  minValue="-127" maxValue="127" />
     <parameter component-id="m8" index="7" name="morph:p8" class="morph" role="morph"  minValue="-127" maxValue="127" />
     <!-- custom attributes -->
-    <attribute name="cycles" type="double" value="0.6" />
+    <attribute name="cycles" type="double" value="0.8" />
     <attribute name="x-mem" type="double" value="0.07" />
     <attribute name="y-mem" type="double" value="0.0" />
     <attribute name="prog-mem" type="double" value="0.1" />
@@ -528,7 +528,7 @@
     <parameter component-id="m15" index="14" name="morph:p15" class="morph" role="morph"  minValue="-127" maxValue="127" />
     <parameter component-id="m16" index="15" name="morph:p16" class="morph" role="morph"  minValue="-127" maxValue="127" />
     <!-- custom attributes -->
-    <attribute name="cycles" type="double" value="0.6" />
+    <attribute name="cycles" type="double" value="0.8" />
     <attribute name="x-mem" type="double" value="0.07" />
     <attribute name="y-mem" type="double" value="0.0" />
     <attribute name="prog-mem" type="double" value="0.1" />
@@ -649,7 +649,7 @@
     <parameter component-id="m39" index="38" name="morph:p39" class="morph" role="morph"  minValue="-127" maxValue="127" />
     <parameter component-id="m40" index="39" name="morph:p40" class="morph" role="morph"  minValue="-127" maxValue="127" />
     <!-- custom attributes -->
-    <attribute name="cycles" type="double" value="0.6" />
+    <attribute name="cycles" type="double" value="0.8" />
     <attribute name="x-mem" type="double" value="0.07" />
     <attribute name="y-mem" type="double" value="0.0" />
     <attribute name="prog-mem" type="double" value="0.1" />
@@ -683,7 +683,7 @@
     <parameter component-id="m3" index="2" name="morph:cv amount" class="morph" role="morph"  minValue="-127" maxValue="127" />
     <parameter component-id="m4" index="3" name="morph:out" class="morph" role="morph"  minValue="-127" maxValue="127" />
     <!-- custom attributes -->
-    <attribute name="cycles" type="double" value="11.3" />
+    <attribute name="cycles" type="double" value="13.0" />
     <attribute name="x-mem" type="double" value="0.7" />
     <attribute name="y-mem" type="double" value="0.0" />
     <attribute name="prog-mem" type="double" value="1.7" />
@@ -719,7 +719,7 @@
     <parameter component-id="m4" index="3" name="morph:cv amount" class="morph" role="morph"  minValue="-127" maxValue="127"/>
     <parameter component-id="m5" index="4" name="morph:feedback" class="morph" role="morph"  minValue="-127" maxValue="127"/>
     <!-- custom attributes -->
-    <attribute name="cycles" type="double" value="9.6" />
+    <attribute name="cycles" type="double" value="11.1" />
     <attribute name="x-mem" type="double" value="0.09375" />
     <attribute name="y-mem" type="double" value="0.15625" />
     <attribute name="prog-mem" type="double" value="0.375" />
@@ -755,7 +755,7 @@
     <parameter component-id="m4" index="3" name="morph:out" class="morph" role="morph"  minValue="-127" maxValue="127" />
     <parameter component-id="m5" index="4" name="morph:decay" class="morph" role="morph"  minValue="-127" maxValue="127" />
     <!-- custom attributes -->
-    <attribute name="cycles" type="double" value="19.8" />
+    <attribute name="cycles" type="double" value="22.9" />
     <attribute name="x-mem" type="double" value="1.2" />
     <attribute name="y-mem" type="double" value="0.0" />
     <attribute name="prog-mem" type="double" value="2.2" />
@@ -791,7 +791,7 @@
     <parameter component-id="m4" index="3" name="morph:ring" class="morph" role="morph"  minValue="-127" maxValue="127" />
     <parameter component-id="m5" index="4" name="morph:ping" class="morph" role="morph"  minValue="-127" maxValue="127" />
     <!-- custom attributes -->
-    <attribute name="cycles" type="double" value="32.1" />
+    <attribute name="cycles" type="double" value="37.0" />
     <attribute name="x-mem" type="double" value="2.0" />
     <attribute name="y-mem" type="double" value="0.0" />
     <attribute name="prog-mem" type="double" value="5.1" />
@@ -828,7 +828,7 @@
     <parameter component-id="m5" index="4" name="morph:level" class="morph" role="morph"  minValue="-127" maxValue="127"/>
     <parameter component-id="m6" index="5" name="morph:clean" class="morph" role="morph"  minValue="-127" maxValue="127"/>
     <!-- custom attributes -->
-    <attribute name="cycles" type="double" value="27.5" />
+    <attribute name="cycles" type="double" value="31.7" />
     <attribute name="x-mem" type="double" value="0.09375" />
     <attribute name="y-mem" type="double" value="0.15625" />
     <attribute name="prog-mem" type="double" value="0.375" />
@@ -866,7 +866,7 @@
     <parameter component-id="m6" index="5" name="morph:level" class="morph" role="morph"  minValue="-127" maxValue="127"/>
     <parameter component-id="m7" index="6" name="morph:clean" class="morph" role="morph"  minValue="-1" maxValue="1" />
     <!-- custom attributes -->
-    <attribute name="cycles" type="double" value="31.3" />
+    <attribute name="cycles" type="double" value="36.1" />
     <attribute name="x-mem" type="double" value="0.09375" />
     <attribute name="y-mem" type="double" value="0.15625" />
     <attribute name="prog-mem" type="double" value="0.375" />
@@ -901,7 +901,7 @@
     <parameter component-id="m3" index="2" name="morph:a" class="morph" role="morph"  minValue="-127" maxValue="127"/>
     <parameter component-id="m4" index="3" name="morph:b" class="morph" role="morph"  minValue="-15" maxValue="15" />
     <!-- custom attributes -->
-    <attribute name="cycles" type="double" value="20.7" />
+    <attribute name="cycles" type="double" value="23.9" />
     <attribute name="x-mem" type="double" value="0.09375" />
     <attribute name="y-mem" type="double" value="0.15625" />
     <attribute name="prog-mem" type="double" value="0.375" />
@@ -935,7 +935,7 @@
     <parameter component-id="m3" index="2" name="morph:kbt" class="morph" role="morph"  minValue="-127" maxValue="127"/>
     <parameter component-id="m4" index="3" name="morph:drive" class="morph" role="morph"  minValue="-127" maxValue="127"/>
     <!-- custom attributes -->
-    <attribute name="cycles" type="double" value="39.9" />
+    <attribute name="cycles" type="double" value="45.9" />
     <attribute name="x-mem" type="double" value="0.09375" />
     <attribute name="y-mem" type="double" value="0.15625" />
     <attribute name="prog-mem" type="double" value="0.375" />
@@ -972,7 +972,7 @@
     <parameter component-id="m6" index="5" name="morph:dcw" class="morph" role="morph"  minValue="-127" maxValue="127"/>
     <parameter component-id="m7" index="6" name="morph:level" class="morph" role="morph"  minValue="-127" maxValue="127"/>
     <!-- custom attributes -->
-    <attribute name="cycles" type="double" value="34.9" />
+    <attribute name="cycles" type="double" value="40.2" />
     <attribute name="x-mem" type="double" value="0.09375" />
     <attribute name="y-mem" type="double" value="0.15625" />
     <attribute name="prog-mem" type="double" value="0.375" />
@@ -1010,7 +1010,7 @@
     <parameter component-id="m6" index="5" name="morph:level" class="morph" role="morph"  minValue="-127" maxValue="127"/>
     <parameter component-id="m7" index="6" name="morph:clean" class="morph" role="morph"  minValue="-1" maxValue="1" />
     <!-- custom attributes -->
-    <attribute name="cycles" type="double" value="68.2" />
+    <attribute name="cycles" type="double" value="78.4" />
     <attribute name="x-mem" type="double" value="0.09375" />
     <attribute name="y-mem" type="double" value="0.15625" />
     <attribute name="prog-mem" type="double" value="0.375" />
@@ -1045,7 +1045,7 @@
     <parameter component-id="m4" index="3" name="morph:shape" class="morph" role="morph"  minValue="-127" maxValue="127"/>
     <parameter component-id="m5" index="4" name="morph:level" class="morph" role="morph"  minValue="-127" maxValue="127"/>
     <!-- custom attributes -->
-    <attribute name="cycles" type="double" value="28.1" />
+    <attribute name="cycles" type="double" value="32.4" />
     <attribute name="x-mem" type="double" value="0.09375" />
     <attribute name="y-mem" type="double" value="0.15625" />
     <attribute name="prog-mem" type="double" value="0.375" />
@@ -1084,7 +1084,7 @@
     <parameter component-id="m5" index="4" name="morph:position" class="morph" role="morph"  minValue="-127" maxValue="127"/>
     <parameter component-id="m6" index="5" name="morph:level" class="morph" role="morph"  minValue="-127" maxValue="127"/>
     <!-- custom attributes -->
-    <attribute name="cycles" type="double" value="64.8" />
+    <attribute name="cycles" type="double" value="74.7" />
     <attribute name="x-mem" type="double" value="0.09375" />
     <attribute name="y-mem" type="double" value="0.15625" />
     <attribute name="prog-mem" type="double" value="0.375" />
@@ -1122,7 +1122,7 @@
     <parameter component-id="m6" index="5" name="morph:accent" class="morph" role="morph"  minValue="-127" maxValue="127"/>
     <parameter component-id="m7" index="6" name="morph:level" class="morph" role="morph"  minValue="-127" maxValue="127"/>
     <!-- custom attributes -->
-    <attribute name="cycles" type="double" value="14.1" />
+    <attribute name="cycles" type="double" value="16.2" />
     <attribute name="x-mem" type="double" value="0.25" />
     <attribute name="y-mem" type="double" value="0.0" />
     <attribute name="prog-mem" type="double" value="0.5" />
@@ -1159,7 +1159,7 @@
     <parameter component-id="m5" index="4" name="morph:accent" class="morph" role="morph"  minValue="-127" maxValue="127"/>
     <parameter component-id="m6" index="5" name="morph:level" class="morph" role="morph"  minValue="-127" maxValue="127"/>
     <!-- custom attributes -->
-    <attribute name="cycles" type="double" value="14.3" />
+    <attribute name="cycles" type="double" value="16.5" />
     <attribute name="x-mem" type="double" value="0.25" />
     <attribute name="y-mem" type="double" value="0.0" />
     <attribute name="prog-mem" type="double" value="0.5" />
@@ -1196,7 +1196,7 @@
     <parameter component-id="m5" index="4" name="morph:accent" class="morph" role="morph"  minValue="-127" maxValue="127"/>
     <parameter component-id="m6" index="5" name="morph:level" class="morph" role="morph"  minValue="-127" maxValue="127"/>
     <!-- custom attributes -->
-    <attribute name="cycles" type="double" value="11.1" />
+    <attribute name="cycles" type="double" value="12.9" />
     <attribute name="x-mem" type="double" value="0.25" />
     <attribute name="y-mem" type="double" value="0.0" />
     <attribute name="prog-mem" type="double" value="0.5" />
@@ -1235,7 +1235,7 @@
     <parameter component-id="m7" index="6" name="morph:accent" class="morph" role="morph"  minValue="-127" maxValue="127"/>
     <parameter component-id="m8" index="7" name="morph:level" class="morph" role="morph"  minValue="-127" maxValue="127"/>
     <!-- custom attributes -->
-    <attribute name="cycles" type="double" value="13.2" />
+    <attribute name="cycles" type="double" value="15.2" />
     <attribute name="x-mem" type="double" value="0.25" />
     <attribute name="y-mem" type="double" value="0.0" />
     <attribute name="prog-mem" type="double" value="0.5" />
@@ -1272,7 +1272,7 @@
     <parameter component-id="m5" index="4" name="morph:accent" class="morph" role="morph"  minValue="-127" maxValue="127"/>
     <parameter component-id="m6" index="5" name="morph:level" class="morph" role="morph"  minValue="-127" maxValue="127"/>
     <!-- custom attributes -->
-    <attribute name="cycles" type="double" value="14.7" />
+    <attribute name="cycles" type="double" value="17.0" />
     <attribute name="x-mem" type="double" value="0.25" />
     <attribute name="y-mem" type="double" value="0.0" />
     <attribute name="prog-mem" type="double" value="0.5" />
@@ -1309,7 +1309,7 @@
     <parameter component-id="m5" index="4" name="morph:accent" class="morph" role="morph"  minValue="-127" maxValue="127"/>
     <parameter component-id="m6" index="5" name="morph:level" class="morph" role="morph"  minValue="-127" maxValue="127"/>
     <!-- custom attributes -->
-    <attribute name="cycles" type="double" value="12.5" />
+    <attribute name="cycles" type="double" value="14.5" />
     <attribute name="x-mem" type="double" value="0.25" />
     <attribute name="y-mem" type="double" value="0.0" />
     <attribute name="prog-mem" type="double" value="0.5" />
@@ -1361,7 +1361,7 @@
     <parameter component-id="m13" index="12" name="morph:fine" class="morph" role="morph"  minValue="-127" maxValue="127"/>
     <parameter component-id="m14" index="13" name="morph:level" class="morph" role="morph"  minValue="-127" maxValue="127"/>
     <!-- custom attributes -->
-    <attribute name="cycles" type="double" value="10.4" />
+    <attribute name="cycles" type="double" value="12.0" />
     <attribute name="x-mem" type="double" value="0.5" />
     <attribute name="y-mem" type="double" value="0.0" />
     <attribute name="prog-mem" type="double" value="1.0" />
@@ -1399,7 +1399,7 @@
     <parameter component-id="m7" index="6" name="morph:fine" class="morph" role="morph"  minValue="-127" maxValue="127"/>
     <parameter component-id="m8" index="7" name="morph:level" class="morph" role="morph"  minValue="-127" maxValue="127"/>
     <!-- custom attributes -->
-    <attribute name="cycles" type="double" value="19.8" />
+    <attribute name="cycles" type="double" value="22.9" />
     <attribute name="x-mem" type="double" value="0.25" />
     <attribute name="y-mem" type="double" value="0.0" />
     <attribute name="prog-mem" type="double" value="0.75" />
@@ -1437,7 +1437,7 @@
     <parameter component-id="m6" index="5" name="morph:horn" class="morph" role="morph"  minValue="-127" maxValue="127"/>
     <parameter component-id="m7" index="6" name="morph:drum" class="morph" role="morph"  minValue="-127" maxValue="127"/>
     <!-- custom attributes -->
-    <attribute name="cycles" type="double" value="20.6" />
+    <attribute name="cycles" type="double" value="23.8" />
     <attribute name="x-mem" type="double" value="2.0" />
     <attribute name="y-mem" type="double" value="0.0" />
     <attribute name="prog-mem" type="double" value="0.75" />
@@ -1474,7 +1474,7 @@
     <parameter component-id="m6" index="5" name="morph:fine" class="morph" role="morph"  minValue="-127" maxValue="127"/>
     <parameter component-id="m7" index="6" name="morph:level" class="morph" role="morph"  minValue="-127" maxValue="127"/>
     <!-- custom attributes -->
-    <attribute name="cycles" type="double" value="17.1" />
+    <attribute name="cycles" type="double" value="19.8" />
     <attribute name="x-mem" type="double" value="1.0" />
     <attribute name="y-mem" type="double" value="0.0" />
     <attribute name="prog-mem" type="double" value="0.75" />
@@ -1515,7 +1515,7 @@
     <parameter component-id="m7" index="6" name="morph:oct" class="morph" role="morph"  minValue="-2" maxValue="2"/>
     <light component-id="ledBits" type="led-array" name="Note 1-4" minValue="0" maxValue="15" />
     <!-- custom attributes -->
-    <attribute name="cycles" type="double" value="7.4" />
+    <attribute name="cycles" type="double" value="8.5" />
     <attribute name="x-mem" type="double" value="0.5" />
     <attribute name="y-mem" type="double" value="0.0" />
     <attribute name="prog-mem" type="double" value="2.0" />
@@ -1559,7 +1559,7 @@
     <parameter component-id="m7" index="6" name="morph:bits" class="morph" role="morph"  minValue="-5" maxValue="5"/>
     <light component-id="ledBits" type="led-array" name="Bits 1-8" minValue="0" maxValue="255" />
     <!-- custom attributes -->
-    <attribute name="cycles" type="double" value="11.2" />
+    <attribute name="cycles" type="double" value="12.9" />
     <attribute name="x-mem" type="double" value="0.5" />
     <attribute name="y-mem" type="double" value="0.0" />
     <attribute name="prog-mem" type="double" value="2.0" />
@@ -1663,7 +1663,7 @@
     <parameter component-id="m36" index="35" name="morph:span" class="morph" role="morph"  minValue="-15" maxValue="15"/>
     <light component-id="ledBits" type="led-array" name="A B Logic" minValue="0" maxValue="7" />
     <!-- custom attributes -->
-    <attribute name="cycles" type="double" value="8.4" />
+    <attribute name="cycles" type="double" value="9.7" />
     <attribute name="x-mem" type="double" value="1.0" />
     <attribute name="y-mem" type="double" value="0.0" />
     <attribute name="prog-mem" type="double" value="4.0" />
@@ -1702,7 +1702,7 @@
     <parameter component-id="m5" index="4" name="morph:mix" class="morph" role="morph"  minValue="-127" maxValue="127"/>
     <parameter component-id="m6" index="5" name="morph:mod" class="morph" role="morph"  minValue="-127" maxValue="127"/>
     <!-- custom attributes -->
-    <attribute name="cycles" type="double" value="19.2" />
+    <attribute name="cycles" type="double" value="23.8" />
     <attribute name="x-mem" type="double" value="62.0" />
     <attribute name="y-mem" type="double" value="90.0" />
     <attribute name="prog-mem" type="double" value="1.25" />
@@ -1740,7 +1740,7 @@
     <parameter component-id="m6" index="5" name="morph:level" class="morph" role="morph"  minValue="-127" maxValue="127"/>
     <parameter component-id="m7" index="6" name="morph:bank" class="morph" role="morph"  minValue="-15" maxValue="15"/>
     <!-- custom attributes -->
-    <attribute name="cycles" type="double" value="19.7" />
+    <attribute name="cycles" type="double" value="22.8" />
     <attribute name="x-mem" type="double" value="49.6" />
     <attribute name="y-mem" type="double" value="0.0" />
     <attribute name="prog-mem" type="double" value="3.0" />
@@ -1775,7 +1775,7 @@
     <parameter component-id="m4" index="3" name="morph:loop" class="morph" role="morph"  minValue="-1" maxValue="1"/>
     <parameter component-id="m5" index="4" name="morph:level" class="morph" role="morph"  minValue="-127" maxValue="127"/>
     <!-- custom attributes -->
-    <attribute name="cycles" type="double" value="18.2" />
+    <attribute name="cycles" type="double" value="21.0" />
     <attribute name="x-mem" type="double" value="42.7" />
     <attribute name="y-mem" type="double" value="0.0" />
     <attribute name="prog-mem" type="double" value="11.0" />

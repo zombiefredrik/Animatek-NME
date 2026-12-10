@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+- **La capa: la carga de cada módulo con el margen de ciclos** (2026-12-10, zombieFredrik con
+  Claude). Escrita otra vez con `make_nme_data.py --layer` desde la rama `room` de G1-Mods, que
+  ahora declara al OS los ciclos de cada módulo con un 15 % de margen (y la Reverb pasa de 150 a
+  161): 44 líneas de `data/mods-modules.xml`, solo el atributo `cycles`. Las cifras son las que
+  lleva la imagen 10 de la rama. Local, sin reconstruir la app todavía.
+
 - **`NME_SNAPSHOT_OFFLINE=1`: las fotos sin abrir ningún puerto MIDI** (2026-12-10, zombieFredrik con
   Claude). La pasada de fotos (`NME_SNAPSHOT_DIR`) se conectaba sola al sinte recordado, y el patch de
   su slot sustituía al de `NME_SNAPSHOT_PATCH`: las fotos enseñaban el sinte, no el patch pedido. Con
