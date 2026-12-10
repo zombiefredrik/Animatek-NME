@@ -2,6 +2,13 @@
 
 ## Unreleased
 
+- **La capa: Lucy, cuatro canales de reloj** (2026-12-11, zombieFredrik con Claude). Escrita otra vez con
+  `make_nme_data.py --layer` desde la rama `room` de G1-Mods, que tiene otro módulo nuevo, un prototipo:
+  Lucy (variante 3 de frame40, «Lucy's Gym»), cuatro canales sobre un tempo, cada uno con Rate, Wave,
+  Width, Phase, Swing, un patrón euclidiano (Steps, Fill, Rot) y Prob; Tempo y Run; entrada Rst y cuatro
+  salidas. Solo `data/mods-modules.xml` y `data/mods-theme.xml`. El panel, visto en la pasada de fotos.
+  Local.
+
 - **La capa: Op4, una voz de cuatro operadores** (2026-12-11, zombieFredrik con Claude). Escrita otra
   vez con `make_nme_data.py --layer` desde la rama `room` de G1-Mods, que tiene un módulo nuevo:
   Op4 (variante 2 de frame40), síntesis FM de cuatro operadores con ocho algoritmos, una fila de
