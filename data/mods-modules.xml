@@ -1945,7 +1945,7 @@
     <parameter component-id="p36" index="35" name="prob 4" class="parameter" defaultValue="127" extension="m36" />
     <parameter component-id="p37" index="36" name="tempo" class="parameter" defaultValue="80" formatter="value+40" extension="m37" />
     <parameter component-id="p38" index="37" name="run" class="parameter" defaultValue="1" maxValue="1" extension="m38" />
-    <parameter component-id="p39" index="38" name="unused 39" class="parameter" defaultValue="0" />
+    <parameter component-id="p39" index="38" name="loop" class="parameter" defaultValue="0" extension="m39" />
     <parameter component-id="p40" index="39" name="unused 40" class="parameter" defaultValue="0" />
     <parameter component-id="m1" index="0" name="morph:rate 1" class="morph" role="morph"  minValue="-19" maxValue="19"/>
     <parameter component-id="m2" index="1" name="morph:wave 1" class="morph" role="morph"  minValue="-5" maxValue="5"/>
@@ -1985,8 +1985,9 @@
     <parameter component-id="m36" index="35" name="morph:prob 4" class="morph" role="morph"  minValue="-127" maxValue="127"/>
     <parameter component-id="m37" index="36" name="morph:tempo" class="morph" role="morph"  minValue="-127" maxValue="127"/>
     <parameter component-id="m38" index="37" name="morph:run" class="morph" role="morph"  minValue="-1" maxValue="1"/>
+    <parameter component-id="m39" index="38" name="morph:loop" class="morph" role="morph"  minValue="-127" maxValue="127"/>
     <!-- custom attributes -->
-    <attribute name="cycles" type="double" value="14.0" />
+    <attribute name="cycles" type="double" value="15.3" />
     <attribute name="x-mem" type="double" value="0.5" />
     <attribute name="y-mem" type="double" value="0.0" />
     <attribute name="prog-mem" type="double" value="1.0" />

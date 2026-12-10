@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+- **La capa: Lucy con Loop, Sine y las salidas a la derecha** (2026-12-11, zombieFredrik con Claude).
+  Escrita otra vez desde la rama `room` de G1-Mods: Lucy tiene un mando nuevo, Loop (las tiradas de
+  dados se repiten en cada vuelta del patrón), la forma Sine en lugar de Hump, y sus cuatro salidas a
+  la derecha de cada fila (petición de Fredrik: las salidas abajo o a la derecha, no a la izquierda).
+  Solo `data/mods-modules.xml` y `data/mods-theme.xml`. El panel, visto en la pasada de fotos. Local.
+
 - **La capa: Lucy, cuatro canales de reloj** (2026-12-11, zombieFredrik con Claude). Escrita otra vez con
   `make_nme_data.py --layer` desde la rama `room` de G1-Mods, que tiene otro módulo nuevo, un prototipo:
   Lucy (variante 3 de frame40, «Lucy's Gym»), cuatro canales sobre un tempo, cada uno con Rate, Wave,
