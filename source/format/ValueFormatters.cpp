@@ -652,8 +652,13 @@ static const std::unordered_map<juce::String, Fn>& registry()
 juce::String format (const juce::String& name, int value)
 {
     if (name.isEmpty())         return juce::String (value);
-    if (name == "value+1")      return juce::String (value + 1);
-    if (name == "value-64")     return juce::String (value - 64);
+    // "value+N" and "value-N", any N: the number shown is the value moved by N
+    if (name.startsWith ("value+") || name.startsWith ("value-"))
+    {
+        const auto digits = name.substring (6);
+        if (digits.isNotEmpty() && digits.containsOnly ("0123456789"))
+            return juce::String (value + (name[5] == '+' ? 1 : -1) * digits.getIntValue());
+    }
 
     const auto& reg = registry();
     auto it = reg.find (name);

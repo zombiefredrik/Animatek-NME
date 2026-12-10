@@ -2,6 +2,13 @@
 
 ## Unreleased
 
+- **El formateador «value+N» / «value-N» vale para cualquier N** (2026-12-10, zombieFredrik con
+  Claude). `ValueFormatters::format` solo reconocía dos textos, «value+1» y «value-64»; cualquier
+  otro caía al valor en crudo. Los módulos de la capa dicen «value+2» (Steps de ChipArp: 0..2 son
+  2..4 notas) y «value+3», y el editor mostraba 0-2. Ahora se lee el signo y el número. Probado:
+  seis comprobaciones nuevas en `tests/test_seq_note_names.cpp`; `nme_tests` 252 de 254 (los dos
+  que fallan son de antes y de macOS: un puerto MIDI que el sistema no da y «Ctrl» frente a «Cmd»).
+
 - **Una subida completa lleva los valores custom de cada módulo, no los del que tuvo su índice**
   (2026-12-09, zombieFredrik con Claude). `PatchSerializer::serializeCustomDump` tomaba, para cada
   módulo, la entrada con la que se leyó el patch (`polyCustomDump`/`commonCustomDump`) si había una
