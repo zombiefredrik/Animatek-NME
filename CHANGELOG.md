@@ -2,6 +2,13 @@
 
 ## Unreleased
 
+- **`NME_SNAPSHOT_OFFLINE=1`: las fotos sin abrir ningún puerto MIDI** (2026-12-10, zombieFredrik con
+  Claude). La pasada de fotos (`NME_SNAPSHOT_DIR`) se conectaba sola al sinte recordado, y el patch de
+  su slot sustituía al de `NME_SNAPSHOT_PATCH`: las fotos enseñaban el sinte, no el patch pedido. Con
+  la variable no se llama a `attemptAutoConnect`. Y **la capa escrita otra vez** desde la rama `room`
+  de G1-Mods: las filas de arriba de doce paneles de zombieFredrik ya no pisan el nombre del módulo
+  (solo `data/mods-theme.xml`). Visto en las fotos, antes y después. Local.
+
 - **La capa: los nombres largos de los módulos de zombieFredrik terminan en «(G1M-zF)»**
   (2026-12-10, zombieFredrik con Claude). Escrita otra vez con `make_nme_data.py --layer` desde la
   rama `room` de G1-Mods: 31 líneas de `data/mods-modules.xml`, solo nombres largos. Local.

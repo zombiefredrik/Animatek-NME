@@ -1196,7 +1196,10 @@ MainComponent::MainComponent(juce::ApplicationProperties &props)
   // Auto-connect after UI is set up (with delay to let ALSA enumerate devices)
   {
     juce::Component::SafePointer<MainComponent> safeThis(this);
-    juce::Timer::callAfterDelay(500, [safeThis]() { if (safeThis) safeThis->attemptAutoConnect(); });
+    // NME_SNAPSHOT_OFFLINE=1: the picture-taking run opens no MIDI port, so the patch it was given
+    // (NME_SNAPSHOT_PATCH) is what the pictures show, not what a connected synth has in its slot
+    if (juce::SystemStats::getEnvironmentVariable("NME_SNAPSHOT_OFFLINE", {}).isEmpty())
+      juce::Timer::callAfterDelay(500, [safeThis]() { if (safeThis) safeThis->attemptAutoConnect(); });
 
     // Show beta warning dialog (after UI is ready)
     juce::Timer::callAfterDelay(800, [safeThis]() { if (safeThis) safeThis->showBetaWarning(); });
