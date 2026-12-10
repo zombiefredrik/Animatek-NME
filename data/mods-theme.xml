@@ -1597,7 +1597,7 @@
 		</connector>
 		<label x="220" y="48">Out</label>
 	</module>
-	<module component-id="m116003" width="255" height="62">
+	<module component-id="m109033" width="255" height="62">
 		<name>ChipArp</name>
 		<knob x="52" y="20" size="21">
 			<parameter component-id="p1" alt="rate" />
@@ -1653,7 +1653,7 @@
 		</connector>
 		<label x="221" y="48">Pch</label>
 	</module>
-	<module component-id="m116004" width="255" height="105">
+	<module component-id="m109034" width="255" height="105">
 		<name>Source</name>
 		<knob x="44" y="20" size="21">
 			<parameter component-id="p1" alt="prob" />
@@ -1893,7 +1893,7 @@
 		</button>
 		<light component-id="ledBits" type="led-array" steps="3" bits="true" x="213" y="24" width="21" height="6" />
 	</module>
-	<module component-id="m116005" width="255" height="62">
+	<module component-id="m109035" width="255" height="62">
 		<name>Reverb</name>
 		<knob x="62" y="20" size="21">
 			<parameter component-id="p1" alt="size" />
@@ -1944,7 +1944,7 @@
 		</connector>
 		<label x="228" y="48">R</label>
 	</module>
-	<module component-id="m116006" width="255" height="62">
+	<module component-id="m109036" width="255" height="62">
 		<name>Wave</name>
 		<connector x="2" y="46" size="13" class="cAUDIO">
 			<connector component-id="c1" alt="master" />
@@ -1991,7 +1991,7 @@
 		<label x="101" y="48">Wave</label>
 		<label x="150" y="48">wavetable</label>
 	</module>
-	<module component-id="m116007" width="255" height="62">
+	<module component-id="m109037" width="255" height="62">
 		<name>Speak</name>
 		<connector x="2" y="46" size="13" class="cLOGIC">
 			<connector component-id="c1" alt="trig" />
