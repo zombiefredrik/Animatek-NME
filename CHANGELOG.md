@@ -2,6 +2,14 @@
 
 ## Unreleased
 
+- **La capa: Op4, una voz de cuatro operadores** (2026-12-11, zombieFredrik con Claude). Escrita otra
+  vez con `make_nme_data.py --layer` desde la rama `room` de G1-Mods, que tiene un módulo nuevo:
+  Op4 (variante 2 de frame40), síntesis FM de cuatro operadores con ocho algoritmos, una fila de
+  nueve mandos por operador (Ratio, Fine, Detune, Level, Attack, Decay, Sustain, Release,
+  Velocity), Algorithm, Feedback, Bright y Level; entradas Master, Gate, Vel, Bright y una por
+  operador, salidas Out y Out 3. Solo `data/mods-modules.xml` y `data/mods-theme.xml`. El panel,
+  visto en la pasada de fotos (`NME_SNAPSHOT_OFFLINE=1`). Local.
+
 - **La capa: la carga de cada módulo con el margen de ciclos** (2026-12-10, zombieFredrik con
   Claude). Escrita otra vez con `make_nme_data.py --layer` desde la rama `room` de G1-Mods, que
   ahora declara al OS los ciclos de cada módulo con un 15 % de margen (y la Reverb pasa de 150 a
