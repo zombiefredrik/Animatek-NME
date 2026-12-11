@@ -1987,7 +1987,7 @@
     <parameter component-id="m38" index="37" name="morph:run" class="morph" role="morph"  minValue="-1" maxValue="1"/>
     <parameter component-id="m39" index="38" name="morph:loop" class="morph" role="morph"  minValue="-127" maxValue="127"/>
     <!-- custom attributes -->
-    <attribute name="cycles" type="double" value="15.3" />
+    <attribute name="cycles" type="double" value="8.1" />
     <attribute name="x-mem" type="double" value="0.5" />
     <attribute name="y-mem" type="double" value="0.0" />
     <attribute name="prog-mem" type="double" value="1.0" />

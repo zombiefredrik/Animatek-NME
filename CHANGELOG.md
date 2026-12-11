@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+- **La capa: la carga de Lucy, 8 % de un DSP** (2026-12-11, zombieFredrik con Claude). Lucy pasó de 416
+  a 220 ciclos por tick (un canal por tick; la forma elegida con un salto por registro), y la capa lleva
+  su cifra nueva. Solo el atributo `cycles` de Lucy en `data/mods-modules.xml`. Local.
+
 - **La capa: Lucy con Loop, Sine y las salidas a la derecha** (2026-12-11, zombieFredrik con Claude).
   Escrita otra vez desde la rama `room` de G1-Mods: Lucy tiene un mando nuevo, Loop (las tiradas de
   dados se repiten en cada vuelta del patrón), la forma Sine en lugar de Hump, y sus cuatro salidas a
