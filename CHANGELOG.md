@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+- **La capa: la carga de Lucy, 9,1 %** (2026-12-11, zombieFredrik con Claude). Rnd tiene su propia tirada
+  (antes compartía la de Prob y perdía la parte alta de su rango) y mantiene su valor en los pasos que no
+  suenan: 247 ciclos en el tick más caro. Solo el atributo `cycles` de Lucy en `data/mods-modules.xml`.
+  Local.
+
 - **La capa: la carga de Lucy, 8,8 %** (2026-12-11, zombieFredrik con Claude). Chaos y Glide mantienen
   su valor en los pasos que no suenan (el caos avanza solo cuando el paso suena): 239 ciclos en el tick
   más caro. Solo el atributo `cycles` de Lucy en `data/mods-modules.xml`. Local.
