@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+- **La capa: KnobCV** (2026-12-11, zombieFredrik con Claude). Un módulo nuevo de G1-Mods, un prototipo
+  (la variante 38 de frame8): un CV que gira un mando. El parámetro al que está asignado el mando del
+  panel elegido en Knob sigue a In alrededor del valor que tiene, en la proporción Amount. Escrita desde
+  la rama `room` de G1-Mods: `data/mods-modules.xml` y `data/mods-theme.xml`. Local.
+
 - **La capa: la carga de Lucy, 9,1 %** (2026-12-11, zombieFredrik con Claude). Rnd tiene su propia tirada
   (antes compartía la de Prob y perdía la parte alta de su rango) y mantiene su valor en los pasos que no
   suenan: 247 ciclos en el tick más caro. Solo el atributo `cycles` de Lucy en `data/mods-modules.xml`.
