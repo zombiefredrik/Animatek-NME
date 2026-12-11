@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+- **La capa: Lucy sigue un reloj** (2026-12-11, zombieFredrik con Claude). Lucy ya no tiene tempo propio:
+  una entrada Clk (la primera) junto a Rst, y el mando Pulses en lugar de Tempo (cuántos pulsos del reloj
+  son un tiempo: 1 a 96; 24 para la primera salida del ClkGen y un reloj MIDI). Su carga, 11 % de un DSP.
+  KnobCV: solo su cifra de carga. Escrita desde la rama `room` de G1-Mods: `data/mods-modules.xml` y
+  `data/mods-theme.xml`. Local.
+
 - **La capa: KnobCV** (2026-12-11, zombieFredrik con Claude). Un módulo nuevo de G1-Mods, un prototipo
   (la variante 38 de frame8): un CV que gira un mando. El parámetro al que está asignado el mando del
   panel elegido en Knob sigue a In alrededor del valor que tiene, en la proporción Amount. Escrita desde
