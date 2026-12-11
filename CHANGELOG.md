@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+- **La capa: Lucy con caos** (2026-12-11, zombieFredrik con Claude). Lucy tiene dos formas más, Chaos
+  y Glide (un mapa logístico por canal, un paso en cada paso; Width es cuánto caos), así que Wave llega
+  a 7 en sus cuatro canales, y su carga es 8,7 % de un DSP (236 ciclos en el tick más caro). Solo
+  `data/mods-modules.xml`, escrita desde la rama `room` de G1-Mods. Local.
+
 - **La capa: la carga de Lucy, 8 % de un DSP** (2026-12-11, zombieFredrik con Claude). Lucy pasó de 416
   a 220 ciclos por tick (un canal por tick; la forma elegida con un salto por registro), y la capa lleva
   su cifra nueva. Solo el atributo `cycles` de Lucy en `data/mods-modules.xml`. Local.
