@@ -1045,7 +1045,7 @@
     <parameter component-id="m4" index="3" name="morph:shape" class="morph" role="morph"  minValue="-127" maxValue="127"/>
     <parameter component-id="m5" index="4" name="morph:level" class="morph" role="morph"  minValue="-127" maxValue="127"/>
     <!-- custom attributes -->
-    <attribute name="cycles" type="double" value="32.4" />
+    <attribute name="cycles" type="double" value="15.3" />
     <attribute name="x-mem" type="double" value="0.09375" />
     <attribute name="y-mem" type="double" value="0.15625" />
     <attribute name="prog-mem" type="double" value="0.375" />

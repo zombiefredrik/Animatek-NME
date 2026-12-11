@@ -2,11 +2,10 @@
 
 ## Unreleased
 
-- **La capa: las cargas de siete módulos tras reescribirlos** (2026-12-11, zombieFredrik con Claude). Siete
+- **La capa: las cargas de ocho módulos tras reescribirlos** (2026-12-11, zombieFredrik con Claude). Ocho
   módulos de G1-Mods se reescribieron para que su muestra más cara cueste menos ciclos; aquí solo cambia la
   cifra de carga de cada uno (% de un DSP): Acid 45,9 a 22,5; Triple 78,4 a 25,8; Circles 74,7 a 28,1; CZ
-  40,2 a 21,1; LPG 37,0 a 14,2; Swarm 36,1 a 19,9; CSaw 31,7 a 19,3. Escrita desde la rama `room` de G1-Mods
-  (36c0d6f): `data/mods-modules.xml`. `tests/check_nme_data.py` de G1-Mods vuelve a dar OK. Local.
+  40,2 a 21,1; LPG 37,0 a 14,2; Swarm 36,1 a 19,9; CSaw 31,7 a 19,3; Chip 32,4 a 15,3. Escrita desde la rama `room` de G1-Mods: `data/mods-modules.xml`. `tests/check_nme_data.py` de G1-Mods vuelve a dar OK. Local.
 
 - **La capa: Lucy sigue un reloj** (2026-12-11, zombieFredrik con Claude). Lucy ya no tiene tempo propio:
   una entrada Clk (la primera) junto a Rst, y el mando Pulses en lugar de Tempo (cuántos pulsos del reloj
