@@ -407,7 +407,7 @@
     <attribute name="height" type="integer" value="4" />
     <attribute name="background" value="#9fc3e0" />
   </module>
-  <module component-id="m109" index="109" name="Frame8" fullname="Escape frame, 8 parameters (G1M-zF)" category="Audio (mods)" role="frame">
+  <module component-id="m109" index="109" name="Frame8" fullname="Escape frame, 8 parameters (G1-Mods)" category="Audio (mods)" role="frame">
     <image type="screenshot" src="img/modules/module-74.png" width="256" height="62" />
     <image type="icon16x16" src="img/icons/16x16/module-id-74.png" width="16" height="16" />
     <image type="icon32x32" src="img/icons/32x32/module-id-74.png" width="32" height="32" />
@@ -464,7 +464,7 @@
     <attribute name="height" type="integer" value="4" />
     <attribute name="background" value="#c9b8d9" />
   </module>
-  <module component-id="m116" index="116" name="Frame16" fullname="Escape frame, 16 parameters (G1M-zF)" category="Audio (mods)" role="frame">
+  <module component-id="m116" index="116" name="Frame16" fullname="Escape frame, 16 parameters (G1-Mods)" category="Audio (mods)" role="frame">
     <image type="screenshot" src="img/modules/module-74.png" width="256" height="62" />
     <image type="icon16x16" src="img/icons/16x16/module-id-74.png" width="16" height="16" />
     <image type="icon32x32" src="img/icons/32x32/module-id-74.png" width="32" height="32" />
@@ -537,7 +537,7 @@
     <attribute name="height" type="integer" value="4" />
     <attribute name="background" value="#c9b8d9" />
   </module>
-  <module component-id="m119" index="119" name="Frame40" fullname="Escape frame, 40 parameters (G1M-zF)" category="Audio (mods)" role="frame">
+  <module component-id="m119" index="119" name="Frame40" fullname="Escape frame, 40 parameters (G1-Mods)" category="Audio (mods)" role="frame">
     <image type="screenshot" src="img/modules/module-74.png" width="256" height="62" />
     <image type="icon16x16" src="img/icons/16x16/module-id-74.png" width="16" height="16" />
     <image type="icon32x32" src="img/icons/32x32/module-id-74.png" width="32" height="32" />
@@ -658,7 +658,7 @@
     <attribute name="height" type="integer" value="4" />
     <attribute name="background" value="#c9b8d9" />
   </module>
-  <module component-id="m109001" index="109001" frame="109" subtype="1" name="Fold" fullname="Wavefolder (G1M-zF)" category="Audio (mods)">
+  <module component-id="m109001" index="109001" frame="109" subtype="1" name="Fold" fullname="Wavefolder (G1-Mods)" category="Audio (mods)">
     <image type="screenshot" src="img/modules/module-74.png" width="256" height="62" />
     <image type="icon16x16" src="img/icons/16x16/module-id-74.png" width="16" height="16" />
     <image type="icon32x32" src="img/icons/32x32/module-id-74.png" width="32" height="32" />
@@ -692,7 +692,7 @@
     <attribute name="height" type="integer" value="4" />
     <attribute name="background" value="#c9b8d9" />
   </module>
-  <module component-id="m109002" index="109002" frame="109" subtype="2" name="TZFM" fullname="Through-zero FM oscillator (G1M-zF)" category="Oscillator (mods)">
+  <module component-id="m109002" index="109002" frame="109" subtype="2" name="TZFM" fullname="Through-zero FM oscillator (G1-Mods)" category="Oscillator (mods)">
     <image type="screenshot" src="img/modules/module-9.png" width="256" height="62" />
     <image type="icon16x16" src="img/icons/16x16/module-id-9.png" width="16" height="16" />
     <image type="icon32x32" src="img/icons/32x32/module-id-9.png" width="32" height="32" />
@@ -728,7 +728,7 @@
     <attribute name="height" type="integer" value="4" />
     <attribute name="background" value="#eda0a4" />
   </module>
-  <module component-id="m109003" index="109003" frame="109" subtype="3" name="StrikeFold" fullname="Wavefolder with a VCA and Strike (G1M-zF)" category="Audio (mods)">
+  <module component-id="m109003" index="109003" frame="109" subtype="3" name="StrikeFold" fullname="Wavefolder with a VCA and Strike (G1-Mods)" category="Audio (mods)">
     <image type="screenshot" src="img/modules/module-74.png" width="256" height="62" />
     <image type="icon16x16" src="img/icons/16x16/module-id-74.png" width="16" height="16" />
     <image type="icon32x32" src="img/icons/32x32/module-id-74.png" width="32" height="32" />
@@ -764,7 +764,7 @@
     <attribute name="height" type="integer" value="4" />
     <attribute name="background" value="#c9b8d9" />
   </module>
-  <module component-id="m109004" index="109004" frame="109" subtype="4" name="LPG" fullname="Low pass gate (G1M-zF)" category="Audio (mods)">
+  <module component-id="m109004" index="109004" frame="109" subtype="4" name="LPG" fullname="Low pass gate (G1-Mods)" category="Audio (mods)">
     <image type="screenshot" src="img/modules/module-74.png" width="256" height="62" />
     <image type="icon16x16" src="img/icons/16x16/module-id-74.png" width="16" height="16" />
     <image type="icon32x32" src="img/icons/32x32/module-id-74.png" width="32" height="32" />
@@ -800,7 +800,7 @@
     <attribute name="height" type="integer" value="4" />
     <attribute name="background" value="#d9c8a8" />
   </module>
-  <module component-id="m109016" index="109016" frame="109" subtype="16" name="CSaw" fullname="Notched saw oscillator (G1M-zF)" category="Oscillator (mods)">
+  <module component-id="m109016" index="109016" frame="109" subtype="16" name="CSaw" fullname="Notched saw oscillator (G1-Mods)" category="Oscillator (mods)">
     <image type="screenshot" src="img/modules/module-9.png" width="256" height="62" />
     <image type="icon16x16" src="img/icons/16x16/module-id-9.png" width="16" height="16" />
     <image type="icon32x32" src="img/icons/32x32/module-id-9.png" width="32" height="32" />
@@ -837,7 +837,7 @@
     <attribute name="height" type="integer" value="4" />
     <attribute name="background" value="#eda0a4" />
   </module>
-  <module component-id="m109017" index="109017" frame="109" subtype="17" name="Swarm" fullname="Saw swarm oscillator (G1M-zF)" category="Oscillator (mods)">
+  <module component-id="m109017" index="109017" frame="109" subtype="17" name="Swarm" fullname="Saw swarm oscillator (G1-Mods)" category="Oscillator (mods)">
     <image type="screenshot" src="img/modules/module-9.png" width="256" height="62" />
     <image type="icon16x16" src="img/icons/16x16/module-id-9.png" width="16" height="16" />
     <image type="icon32x32" src="img/icons/32x32/module-id-9.png" width="32" height="32" />
@@ -875,7 +875,7 @@
     <attribute name="height" type="integer" value="4" />
     <attribute name="background" value="#eda0a4" />
   </module>
-  <module component-id="m109018" index="109018" frame="109" subtype="18" name="Byte" fullname="Bytebeat (G1M-zF)" category="Oscillator (mods)">
+  <module component-id="m109018" index="109018" frame="109" subtype="18" name="Byte" fullname="Bytebeat (G1-Mods)" category="Oscillator (mods)">
     <image type="screenshot" src="img/modules/module-9.png" width="256" height="62" />
     <image type="icon16x16" src="img/icons/16x16/module-id-9.png" width="16" height="16" />
     <image type="icon32x32" src="img/icons/32x32/module-id-9.png" width="32" height="32" />
@@ -910,7 +910,7 @@
     <attribute name="height" type="integer" value="4" />
     <attribute name="background" value="#eda0a4" />
   </module>
-  <module component-id="m109019" index="109019" frame="109" subtype="19" name="Acid" fullname="Acid filter (G1M-zF)" category="Audio (mods)">
+  <module component-id="m109019" index="109019" frame="109" subtype="19" name="Acid" fullname="Acid filter (G1-Mods)" category="Audio (mods)">
     <image type="screenshot" src="img/modules/module-74.png" width="256" height="62" />
     <image type="icon16x16" src="img/icons/16x16/module-id-74.png" width="16" height="16" />
     <image type="icon32x32" src="img/icons/32x32/module-id-74.png" width="32" height="32" />
@@ -944,7 +944,7 @@
     <attribute name="height" type="integer" value="4" />
     <attribute name="background" value="#c8d8a0" />
   </module>
-  <module component-id="m109020" index="109020" frame="109" subtype="20" name="CZ" fullname="Phase distortion oscillator (G1M-zF)" category="Oscillator (mods)">
+  <module component-id="m109020" index="109020" frame="109" subtype="20" name="CZ" fullname="Phase distortion oscillator (G1-Mods)" category="Oscillator (mods)">
     <image type="screenshot" src="img/modules/module-9.png" width="256" height="62" />
     <image type="icon16x16" src="img/icons/16x16/module-id-9.png" width="16" height="16" />
     <image type="icon32x32" src="img/icons/32x32/module-id-9.png" width="32" height="32" />
@@ -981,7 +981,7 @@
     <attribute name="height" type="integer" value="4" />
     <attribute name="background" value="#eda0a4" />
   </module>
-  <module component-id="m109021" index="109021" frame="109" subtype="21" name="Triple" fullname="Triple oscillator (G1M-zF)" category="Oscillator (mods)">
+  <module component-id="m109021" index="109021" frame="109" subtype="21" name="Triple" fullname="Triple oscillator (G1-Mods)" category="Oscillator (mods)">
     <image type="screenshot" src="img/modules/module-9.png" width="256" height="62" />
     <image type="icon16x16" src="img/icons/16x16/module-id-9.png" width="16" height="16" />
     <image type="icon32x32" src="img/icons/32x32/module-id-9.png" width="32" height="32" />
@@ -1019,7 +1019,7 @@
     <attribute name="height" type="integer" value="4" />
     <attribute name="background" value="#eda0a4" />
   </module>
-  <module component-id="m109022" index="109022" frame="109" subtype="22" name="Chip" fullname="Chip tune oscillator (G1M-zF)" category="Oscillator (mods)">
+  <module component-id="m109022" index="109022" frame="109" subtype="22" name="Chip" fullname="Chip tune oscillator (G1-Mods)" category="Oscillator (mods)">
     <image type="screenshot" src="img/modules/module-9.png" width="256" height="62" />
     <image type="icon16x16" src="img/icons/16x16/module-id-9.png" width="16" height="16" />
     <image type="icon32x32" src="img/icons/32x32/module-id-9.png" width="32" height="32" />
@@ -1054,7 +1054,7 @@
     <attribute name="height" type="integer" value="4" />
     <attribute name="background" value="#eda0a4" />
   </module>
-  <module component-id="m109023" index="109023" frame="109" subtype="23" name="Circles" fullname="Modal resonator (G1M-zF)" category="Audio (mods)">
+  <module component-id="m109023" index="109023" frame="109" subtype="23" name="Circles" fullname="Modal resonator (G1-Mods)" category="Audio (mods)">
     <image type="screenshot" src="img/modules/module-74.png" width="256" height="62" />
     <image type="icon16x16" src="img/icons/16x16/module-id-74.png" width="16" height="16" />
     <image type="icon32x32" src="img/icons/32x32/module-id-74.png" width="32" height="32" />
@@ -1093,7 +1093,7 @@
     <attribute name="height" type="integer" value="4" />
     <attribute name="background" value="#c8d8a0" />
   </module>
-  <module component-id="m109024" index="109024" frame="109" subtype="24" name="Kick8" fullname="Bass drum, 808 kind (G1M-zF)" category="Audio (mods)">
+  <module component-id="m109024" index="109024" frame="109" subtype="24" name="Kick8" fullname="Bass drum, 808 kind (G1-Mods)" category="Audio (mods)">
     <image type="screenshot" src="img/modules/module-9.png" width="256" height="62" />
     <image type="icon16x16" src="img/icons/16x16/module-id-9.png" width="16" height="16" />
     <image type="icon32x32" src="img/icons/32x32/module-id-9.png" width="32" height="32" />
@@ -1131,7 +1131,7 @@
     <attribute name="height" type="integer" value="4" />
     <attribute name="background" value="#eda0a4" />
   </module>
-  <module component-id="m109025" index="109025" frame="109" subtype="25" name="Snare8" fullname="Snare drum, 808 kind (G1M-zF)" category="Audio (mods)">
+  <module component-id="m109025" index="109025" frame="109" subtype="25" name="Snare8" fullname="Snare drum, 808 kind (G1-Mods)" category="Audio (mods)">
     <image type="screenshot" src="img/modules/module-9.png" width="256" height="62" />
     <image type="icon16x16" src="img/icons/16x16/module-id-9.png" width="16" height="16" />
     <image type="icon32x32" src="img/icons/32x32/module-id-9.png" width="32" height="32" />
@@ -1168,7 +1168,7 @@
     <attribute name="height" type="integer" value="4" />
     <attribute name="background" value="#eda0a4" />
   </module>
-  <module component-id="m109026" index="109026" frame="109" subtype="26" name="Hat8" fullname="Hi-hat, 808 kind (G1M-zF)" category="Audio (mods)">
+  <module component-id="m109026" index="109026" frame="109" subtype="26" name="Hat8" fullname="Hi-hat, 808 kind (G1-Mods)" category="Audio (mods)">
     <image type="screenshot" src="img/modules/module-9.png" width="256" height="62" />
     <image type="icon16x16" src="img/icons/16x16/module-id-9.png" width="16" height="16" />
     <image type="icon32x32" src="img/icons/32x32/module-id-9.png" width="32" height="32" />
@@ -1205,7 +1205,7 @@
     <attribute name="height" type="integer" value="4" />
     <attribute name="background" value="#eda0a4" />
   </module>
-  <module component-id="m109027" index="109027" frame="109" subtype="27" name="Kick9" fullname="Bass drum, 909 kind (G1M-zF)" category="Audio (mods)">
+  <module component-id="m109027" index="109027" frame="109" subtype="27" name="Kick9" fullname="Bass drum, 909 kind (G1-Mods)" category="Audio (mods)">
     <image type="screenshot" src="img/modules/module-9.png" width="256" height="62" />
     <image type="icon16x16" src="img/icons/16x16/module-id-9.png" width="16" height="16" />
     <image type="icon32x32" src="img/icons/32x32/module-id-9.png" width="32" height="32" />
@@ -1244,7 +1244,7 @@
     <attribute name="height" type="integer" value="4" />
     <attribute name="background" value="#eda0a4" />
   </module>
-  <module component-id="m109028" index="109028" frame="109" subtype="28" name="Snare9" fullname="Snare drum, 909 kind (G1M-zF)" category="Audio (mods)">
+  <module component-id="m109028" index="109028" frame="109" subtype="28" name="Snare9" fullname="Snare drum, 909 kind (G1-Mods)" category="Audio (mods)">
     <image type="screenshot" src="img/modules/module-9.png" width="256" height="62" />
     <image type="icon16x16" src="img/icons/16x16/module-id-9.png" width="16" height="16" />
     <image type="icon32x32" src="img/icons/32x32/module-id-9.png" width="32" height="32" />
@@ -1281,7 +1281,7 @@
     <attribute name="height" type="integer" value="4" />
     <attribute name="background" value="#eda0a4" />
   </module>
-  <module component-id="m109029" index="109029" frame="109" subtype="29" name="Hat9" fullname="Hi-hat, sampled (G1M-zF)" category="Audio (mods)">
+  <module component-id="m109029" index="109029" frame="109" subtype="29" name="Hat9" fullname="Hi-hat, sampled (G1-Mods)" category="Audio (mods)">
     <image type="screenshot" src="img/modules/module-9.png" width="256" height="62" />
     <image type="icon16x16" src="img/icons/16x16/module-id-9.png" width="16" height="16" />
     <image type="icon32x32" src="img/icons/32x32/module-id-9.png" width="32" height="32" />
@@ -1318,7 +1318,7 @@
     <attribute name="height" type="integer" value="4" />
     <attribute name="background" value="#eda0a4" />
   </module>
-  <module component-id="m116002" index="116002" frame="116" subtype="2" name="Organ" fullname="Tonewheel organ (G1M-zF)" category="Oscillator (mods)">
+  <module component-id="m116002" index="116002" frame="116" subtype="2" name="Organ" fullname="Tonewheel organ (G1-Mods)" category="Oscillator (mods)">
     <image type="screenshot" src="img/modules/module-9.png" width="256" height="90" />
     <image type="icon16x16" src="img/icons/16x16/module-id-9.png" width="16" height="16" />
     <image type="icon32x32" src="img/icons/32x32/module-id-9.png" width="32" height="32" />
@@ -1370,7 +1370,7 @@
     <attribute name="height" type="integer" value="6" />
     <attribute name="background" value="#eda0a4" />
   </module>
-  <module component-id="m109030" index="109030" frame="109" subtype="30" name="Trio" fullname="Three chip oscillators (G1M-zF)" category="Oscillator (mods)">
+  <module component-id="m109030" index="109030" frame="109" subtype="30" name="Trio" fullname="Three chip oscillators (G1-Mods)" category="Oscillator (mods)">
     <image type="screenshot" src="img/modules/module-9.png" width="256" height="62" />
     <image type="icon16x16" src="img/icons/16x16/module-id-9.png" width="16" height="16" />
     <image type="icon32x32" src="img/icons/32x32/module-id-9.png" width="32" height="32" />
@@ -1408,7 +1408,7 @@
     <attribute name="height" type="integer" value="4" />
     <attribute name="background" value="#eda0a4" />
   </module>
-  <module component-id="m109031" index="109031" frame="109" subtype="31" name="Rotary" fullname="Rotary speaker (G1M-zF)" category="Audio (mods)">
+  <module component-id="m109031" index="109031" frame="109" subtype="31" name="Rotary" fullname="Rotary speaker (G1-Mods)" category="Audio (mods)">
     <image type="screenshot" src="img/modules/module-9.png" width="256" height="62" />
     <image type="icon16x16" src="img/icons/16x16/module-id-9.png" width="16" height="16" />
     <image type="icon32x32" src="img/icons/32x32/module-id-9.png" width="32" height="32" />
@@ -1446,7 +1446,7 @@
     <attribute name="height" type="integer" value="4" />
     <attribute name="background" value="#eda0a4" />
   </module>
-  <module component-id="m109032" index="109032" frame="109" subtype="32" name="Monk" fullname="Singing voice (G1M-zF)" category="Oscillator (mods)">
+  <module component-id="m109032" index="109032" frame="109" subtype="32" name="Monk" fullname="Singing voice (G1-Mods)" category="Oscillator (mods)">
     <image type="screenshot" src="img/modules/module-9.png" width="256" height="62" />
     <image type="icon16x16" src="img/icons/16x16/module-id-9.png" width="16" height="16" />
     <image type="icon32x32" src="img/icons/32x32/module-id-9.png" width="32" height="32" />
@@ -1483,7 +1483,7 @@
     <attribute name="height" type="integer" value="4" />
     <attribute name="background" value="#eda0a4" />
   </module>
-  <module component-id="m109033" index="109033" frame="109" subtype="33" name="ChipArp" fullname="Chip arpeggio (G1M-zF)" category="Sequencer (mods)">
+  <module component-id="m109033" index="109033" frame="109" subtype="33" name="ChipArp" fullname="Chip arpeggio (G1-Mods)" category="Sequencer (mods)">
     <image type="screenshot" src="img/modules/module-91.png" width="256" height="62" />
     <image type="icon16x16" src="img/icons/16x16/module-id-91.png" width="16" height="16" />
     <image type="icon32x32" src="img/icons/32x32/module-id-91.png" width="32" height="32" />
@@ -1524,7 +1524,7 @@
     <attribute name="height" type="integer" value="4" />
     <attribute name="background" value="#e5babf" />
   </module>
-  <module component-id="m109034" index="109034" frame="109" subtype="34" name="Source" fullname="Source of patterns (G1M-zF)" category="Sequencer (mods)">
+  <module component-id="m109034" index="109034" frame="109" subtype="34" name="Source" fullname="Source of patterns (G1-Mods)" category="Sequencer (mods)">
     <image type="screenshot" src="img/modules/module-91.png" width="256" height="105" />
     <image type="icon16x16" src="img/icons/16x16/module-id-91.png" width="16" height="16" />
     <image type="icon32x32" src="img/icons/32x32/module-id-91.png" width="32" height="32" />
@@ -1568,7 +1568,7 @@
     <attribute name="height" type="integer" value="7" />
     <attribute name="background" value="#e5babf" />
   </module>
-  <module component-id="m119001" index="119001" frame="119" subtype="1" name="Divider" fullname="Rotating clock divider (G1M-zF)" category="Sequencer (mods)">
+  <module component-id="m119001" index="119001" frame="119" subtype="1" name="Divider" fullname="Rotating clock divider (G1-Mods)" category="Sequencer (mods)">
     <image type="screenshot" src="img/modules/module-91.png" width="256" height="90" />
     <image type="icon16x16" src="img/icons/16x16/module-id-91.png" width="16" height="16" />
     <image type="icon32x32" src="img/icons/32x32/module-id-91.png" width="32" height="32" />
@@ -1672,7 +1672,7 @@
     <attribute name="height" type="integer" value="6" />
     <attribute name="background" value="#e5babf" />
   </module>
-  <module component-id="m109035" index="109035" frame="109" subtype="35" name="Reverb" fullname="Reverb (G1M-zF)" category="Audio (mods)">
+  <module component-id="m109035" index="109035" frame="109" subtype="35" name="Reverb" fullname="Reverb (G1-Mods)" category="Audio (mods)">
     <image type="screenshot" src="img/modules/module-9.png" width="256" height="62" />
     <image type="icon16x16" src="img/icons/16x16/module-id-9.png" width="16" height="16" />
     <image type="icon32x32" src="img/icons/32x32/module-id-9.png" width="32" height="32" />
@@ -1711,7 +1711,7 @@
     <attribute name="height" type="integer" value="4" />
     <attribute name="background" value="#eda0a4" />
   </module>
-  <module component-id="m109036" index="109036" frame="109" subtype="36" name="Wave" fullname="Wavetable oscillator (G1M-zF)" category="Oscillator (mods)">
+  <module component-id="m109036" index="109036" frame="109" subtype="36" name="Wave" fullname="Wavetable oscillator (G1-Mods)" category="Oscillator (mods)">
     <image type="screenshot" src="img/modules/module-9.png" width="256" height="62" />
     <image type="icon16x16" src="img/icons/16x16/module-id-9.png" width="16" height="16" />
     <image type="icon32x32" src="img/icons/32x32/module-id-9.png" width="32" height="32" />
@@ -1749,7 +1749,7 @@
     <attribute name="height" type="integer" value="4" />
     <attribute name="background" value="#eda0a4" />
   </module>
-  <module component-id="m109037" index="109037" frame="109" subtype="37" name="Speak" fullname="LPC speech (G1M-zF)" category="Oscillator (mods)">
+  <module component-id="m109037" index="109037" frame="109" subtype="37" name="Speak" fullname="LPC speech (G1-Mods)" category="Oscillator (mods)">
     <image type="screenshot" src="img/modules/module-9.png" width="256" height="62" />
     <image type="icon16x16" src="img/icons/16x16/module-id-9.png" width="16" height="16" />
     <image type="icon32x32" src="img/icons/32x32/module-id-9.png" width="32" height="32" />
@@ -1784,7 +1784,7 @@
     <attribute name="height" type="integer" value="4" />
     <attribute name="background" value="#eda0a4" />
   </module>
-  <module component-id="m119002" index="119002" frame="119" subtype="2" name="Op4" fullname="Four-operator FM voice (G1M-zF)" category="Oscillator (mods)">
+  <module component-id="m119002" index="119002" frame="119" subtype="2" name="Op4" fullname="Four-operator FM voice (G1-Mods)" category="Oscillator (mods)">
     <image type="screenshot" src="img/modules/module-9.png" width="256" height="90" />
     <image type="icon16x16" src="img/icons/16x16/module-id-9.png" width="16" height="16" />
     <image type="icon32x32" src="img/icons/32x32/module-id-9.png" width="32" height="32" />
@@ -1893,7 +1893,7 @@
     <attribute name="height" type="integer" value="10" />
     <attribute name="background" value="#eda0a4" />
   </module>
-  <module component-id="m116003" index="116003" frame="116" subtype="3" name="Lucy" fullname="Lucy's Gym: a clocked lane (G1M-zF)" category="Sequencer (mods)">
+  <module component-id="m116003" index="116003" frame="116" subtype="3" name="Lucy" fullname="Lucy's Gym: a clocked lane (G1-Mods)" category="Sequencer (mods)">
     <image type="screenshot" src="img/modules/module-9.png" width="256" height="90" />
     <image type="icon16x16" src="img/icons/16x16/module-id-9.png" width="16" height="16" />
     <image type="icon32x32" src="img/icons/32x32/module-id-9.png" width="32" height="32" />
@@ -1941,7 +1941,7 @@
     <attribute name="height" type="integer" value="7" />
     <attribute name="background" value="#e5babf" />
   </module>
-  <module component-id="m109038" index="109038" frame="109" subtype="38" name="KnobCV" fullname="A CV that turns a knob (G1M-zF)" category="Control (mods)">
+  <module component-id="m109038" index="109038" frame="109" subtype="38" name="KnobCV" fullname="A CV that turns a knob (G1-Mods)" category="Control (mods)">
     <image type="screenshot" src="img/modules/module-43.png" width="256" height="30" />
     <image type="icon16x16" src="img/icons/16x16/module-id-43.png" width="16" height="16" />
     <image type="icon32x32" src="img/icons/32x32/module-id-43.png" width="32" height="32" />
