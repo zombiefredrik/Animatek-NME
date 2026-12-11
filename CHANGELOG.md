@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+- **La capa: la carga de Lucy, 8,8 %** (2026-12-11, zombieFredrik con Claude). Chaos y Glide mantienen
+  su valor en los pasos que no suenan (el caos avanza solo cuando el paso suena): 239 ciclos en el tick
+  más caro. Solo el atributo `cycles` de Lucy en `data/mods-modules.xml`. Local.
+
 - **La capa: Lucy con caos** (2026-12-11, zombieFredrik con Claude). Lucy tiene dos formas más, Chaos
   y Glide (un mapa logístico por canal, un paso en cada paso; Width es cuánto caos), así que Wave llega
   a 7 en sus cuatro canales, y su carga es 8,7 % de un DSP (236 ciclos en el tick más caro). Solo
