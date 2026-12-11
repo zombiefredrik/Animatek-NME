@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+- **La capa: Lucy es una pista por módulo** (2026-12-11, zombieFredrik con Claude). Lucy pasa del frame40
+  (subtipo 3, retirado) al frame16 (subtipo 3): una pista con Clk y Rst, una salida y diez mandos (Rate, Wave,
+  Width, Phase, Swing, Steps, Fill, Rot, Prob, Loop); se ponen tantas como se quiera en un reloj. Wave es una fila
+  de ocho botones (Gate, Down, Up, Tri, Sine, Rnd, Chs, Gld). Su carga, 6 % de un DSP. Escrita desde la rama
+  `room` de G1-Mods: `data/mods-modules.xml`, `data/mods-theme.xml`. `tests/check_nme_data.py` de G1-Mods: OK.
+
 - **La capa: las cargas de ocho módulos tras reescribirlos** (2026-12-11, zombieFredrik con Claude). Ocho
   módulos de G1-Mods se reescribieron para que su muestra más cara cueste menos ciclos; aquí solo cambia la
   cifra de carga de cada uno (% de un DSP): Acid 45,9 a 22,5; Triple 78,4 a 25,8; Circles 74,7 a 28,1; CZ
