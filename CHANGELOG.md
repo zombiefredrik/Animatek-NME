@@ -19,6 +19,10 @@
   (G1-Mods comprueba que es la misma). La capa trae un display junto a cada perilla, y la etiqueta PosMod en
   el Wave.
 
+- **Capa (propuesta): los módulos de Animatek con las mismas reglas** (2026-12-12, zombieFredrik con
+  Claude; G1-Mods rama `animatek-panels`). Cuentas con display y ◀▶, conmutadores con nombre como filas de
+  botones, String y Mix1-1A como los módulos de audio; Envelope 4 filas; LEDs en Random, Envelope y
+  String. Para aceptar o no, módulo por módulo.
 - **Capa: el Rho de Lorenz se desliza** (2026-12-14, zombieFredrik con Claude; G1-Mods `next`): en el Key el
   Rho hacía ruido de cremallera; ahora el DSP lo lleva a su valor en 5 ms. La capa sólo cambia los ciclos
   de Lorenz, 10.5 -> 11.5.
