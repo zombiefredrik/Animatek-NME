@@ -1570,7 +1570,7 @@
     <parameter component-id="m7" index="6" name="morph:bits" class="morph" role="morph"  minValue="-5" maxValue="5"/>
     <light component-id="ledBits" type="led-array" name="Bits 1-8" minValue="0" maxValue="255" />
     <!-- custom attributes -->
-    <attribute name="cycles" type="double" value="12.9" />
+    <attribute name="cycles" type="double" value="8.7" />
     <attribute name="x-mem" type="double" value="0.5" />
     <attribute name="y-mem" type="double" value="0.0" />
     <attribute name="prog-mem" type="double" value="2.0" />
@@ -1674,7 +1674,7 @@
     <parameter component-id="m36" index="35" name="morph:span" class="morph" role="morph"  minValue="-15" maxValue="15"/>
     <light component-id="ledBits" type="led-array" name="A B Logic" minValue="0" maxValue="7" />
     <!-- custom attributes -->
-    <attribute name="cycles" type="double" value="9.7" />
+    <attribute name="cycles" type="double" value="8.4" />
     <attribute name="x-mem" type="double" value="1.0" />
     <attribute name="y-mem" type="double" value="0.0" />
     <attribute name="prog-mem" type="double" value="4.0" />
